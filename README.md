@@ -85,15 +85,11 @@ python -m pytest
 
 ## 🧠 How it works
 
-```mermaid
-flowchart LR
-    V([🎙️ Voice]) -. optional Whisper .-> T
-    K([⌨️ Text]) --> T[What you said]
-    T --> U{Understand<br/>the intent}
-    U --> S[Conversation<br/>ask · confirm · undo]
-    S --> L[(SQLite ledger<br/>all the maths)]
-    L --> R([💬 Reply])
-```
+<p align="center">
+  <img src="assets/readme/flow.svg" alt="How a sentence becomes a ledger entry" width="100%">
+</p>
+
+Speech is turned into text by an optional local Whisper model.
 
 No language model writes the replies or does the sums. Every number you see comes straight from the ledger.
 
