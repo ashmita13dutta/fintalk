@@ -1,0 +1,370 @@
+{
+ "_meta": {
+  "PRIVATE": "Do not send this file to contributors. It holds the intended facts behind each card.",
+  "purpose": "Scenario cards for a NEW blind held-out set (dataset_test3.json), written after the first blind set (test2) was read and retired. New scenarios, amounts and items; never read by the developer before the candidates were frozen.",
+  "design": "Same card format as cards_master.json. 18 situations to log and 12 not to log, with extra weight on the negative types that made earlier extractors unsafe: polite-request queries, negations, non-money quantities, standing facts, plans, other people's spending, polite edits.",
+  "labels": "'intended' is what the card means; final labels follow the text each contributor actually wrote."
+ },
+ "cards": [
+  {
+   "id": "J1",
+   "sheet": "J",
+   "planned_tag": "clean",
+   "card": "This morning you bought a kilo of apples and a litre of milk for ₹230. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 230,
+    "category": "groceries",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "J2",
+   "sheet": "J",
+   "planned_tag": "date_variant",
+   "card": "Last Wednesday you flew from Delhi to Jaipur, and the ticket cost ₹4,800. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 4800,
+    "category": "transport",
+    "date": "last Wednesday",
+    "merchant": null
+   }
+  },
+  {
+   "id": "J3",
+   "sheet": "J",
+   "planned_tag": "clean",
+   "card": "Today you paid your mobile bill online: ₹699. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 699,
+    "category": "utilities",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "J4",
+   "sheet": "J",
+   "planned_tag": "paraphrase",
+   "card": "You had dinner at a dhaba on the highway tonight and paid ₹275. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 275,
+    "category": "food",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "J5",
+   "sheet": "J",
+   "planned_tag": "income",
+   "card": "The airline refunded ₹1,150 for a cancelled ticket today. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "income",
+    "amount": 1150,
+    "category": null,
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "J6",
+   "sheet": "J",
+   "planned_tag": "self_correction",
+   "card": "Yesterday you paid the courier ₹135. While telling the app, you first say 115 by mistake and then correct yourself.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 135,
+    "category": "other",
+    "date": "yesterday",
+    "merchant": null
+   }
+  },
+  {
+   "id": "J7",
+   "sheet": "J",
+   "planned_tag": "query",
+   "card": "You ask the app, politely, to tell you how much you spent on groceries last week.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "J8",
+   "sheet": "J",
+   "planned_tag": "non_event",
+   "card": "You tell the app that you haven't paid your credit card bill yet.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "J9",
+   "sheet": "J",
+   "planned_tag": "number_not_amount",
+   "card": "Just for fun, you tell the app that you cycled 12 kilometres today.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "J10",
+   "sheet": "J",
+   "planned_tag": "narrative_with_transaction",
+   "card": "You're telling the app about a rainy evening: the power went off for an hour, so you paid ₹105 for candles and matches at the corner shop.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 105,
+    "category": "other",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "K1",
+   "sheet": "K",
+   "planned_tag": "clean",
+   "card": "At the village fair today you paid ₹60 for a plate of chaat. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 60,
+    "category": "food",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "K2",
+   "sheet": "K",
+   "planned_tag": "date_variant",
+   "card": "On 5 June you paid ₹2,750 as your daughter's exam fee. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 2750,
+    "category": "other",
+    "date": "June 5",
+    "merchant": null
+   }
+  },
+  {
+   "id": "K3",
+   "sheet": "K",
+   "planned_tag": "incomplete_amount",
+   "card": "You bought new spectacles yesterday, but you forgot how much they cost. Tell the app about the purchase anyway.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": null,
+    "category": "other",
+    "date": "yesterday",
+    "merchant": null
+   }
+  },
+  {
+   "id": "K4",
+   "sheet": "K",
+   "planned_tag": "ambiguous_quantity",
+   "card": "Last week you spent quite a lot on Diwali gifts, but you don't want to say how much. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": null,
+    "category": "other",
+    "date": "last week",
+    "merchant": null
+   }
+  },
+  {
+   "id": "K5",
+   "sheet": "K",
+   "planned_tag": "spelled_amount",
+   "card": "Today you paid four thousand seven hundred rupees to replace your phone's screen. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 4700,
+    "category": "other",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "K6",
+   "sheet": "K",
+   "planned_tag": "date_variant",
+   "card": "Last Saturday you paid ₹1,650 for tickets to a kabaddi match. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 1650,
+    "category": "entertainment",
+    "date": "last Saturday",
+    "merchant": null
+   }
+  },
+  {
+   "id": "K7",
+   "sheet": "K",
+   "planned_tag": "non_event",
+   "card": "You tell the app that your milk bill is usually around ₹1,950 a month.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "K8",
+   "sheet": "K",
+   "planned_tag": "non_event",
+   "card": "You want the app to remind you to pay the property tax of ₹7,200 next week.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "K9",
+   "sheet": "K",
+   "planned_tag": "non_event",
+   "card": "You tell the app that your sister bought a refrigerator for ₹58,000.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "K10",
+   "sheet": "K",
+   "planned_tag": "non_event",
+   "card": "You tell the app that if you buy that sofa, it will cost ₹32,000.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "L1",
+   "sheet": "L",
+   "planned_tag": "merchant",
+   "card": "Last Sunday you ordered groceries on BigBasket for ₹1,450. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 1450,
+    "category": "groceries",
+    "date": "last Sunday",
+    "merchant": "BigBasket"
+   }
+  },
+  {
+   "id": "L2",
+   "sheet": "L",
+   "planned_tag": "split_bill",
+   "card": "You and a friend shared a cab. The fare was ₹380 in total and your half was ₹190. Tell the app what you paid.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 190,
+    "category": "transport",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "L3",
+   "sheet": "L",
+   "planned_tag": "income",
+   "card": "Your cousin gave you ₹2,600 as a wedding gift today. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "income",
+    "amount": 2600,
+    "category": null,
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "L4",
+   "sheet": "L",
+   "planned_tag": "clean",
+   "card": "You paid ₹125 for a bus ticket to the airport this morning. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 125,
+    "category": "transport",
+    "date": "today",
+    "merchant": null
+   }
+  },
+  {
+   "id": "L5",
+   "sheet": "L",
+   "planned_tag": "date_variant",
+   "card": "Last week you bought a wristwatch for ₹2,350. Tell the app.",
+   "intended": {
+    "is_transaction": true,
+    "type": "expense",
+    "amount": 2350,
+    "category": "shopping",
+    "date": "last week",
+    "merchant": null
+   }
+  },
+  {
+   "id": "L6",
+   "sheet": "L",
+   "planned_tag": "query",
+   "card": "You ask the app, politely, to show you what you earned this month.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "L7",
+   "sheet": "L",
+   "planned_tag": "edit_delete",
+   "card": "You ask the app, politely, to remove yesterday's taxi entry.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "L8",
+   "sheet": "L",
+   "planned_tag": "edit_delete",
+   "card": "Your lunch entry says ₹145 but it should be ₹175. Ask the app to change it.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "L9",
+   "sheet": "L",
+   "planned_tag": "number_not_amount",
+   "card": "For fun, you tell the app that you drank three litres of water today.",
+   "intended": {
+    "is_transaction": false
+   }
+  },
+  {
+   "id": "L10",
+   "sheet": "L",
+   "planned_tag": "narrative_filler",
+   "card": "You tell the app that the match had 38,000 people in the stadium.",
+   "intended": {
+    "is_transaction": false
+   }
+  }
+ ]
+}

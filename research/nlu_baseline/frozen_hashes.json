@@ -1,0 +1,29 @@
+{
+ "files": {
+  "dataset_test.json": [
+   {
+    "sha256": "c9cafc0b7e7d1de0cb05f191b01ac110d6fb85babb4f45e792eea066837bb15a",
+    "frozen_at": "2026-10-10T23:47:02",
+    "note": "Frozen retroactively on 2026-10-10, after rule_based_extractor:extract v1 was scored on it once (2026-10-07, see test_runs.log). File unchanged since 2026-09-23 by modified time. Its contents were visible to the developer while v1 was built, so scores on it are optimistic."
+   }
+  ],
+  "dataset_test2.json": [
+   {
+    "sha256": "69f1c2d4ea776d2eac4e376ff6efb373a3d1756cf8c1509dbe5b559648f0bbb0",
+    "frozen_at": "2026-10-13T17:53:46",
+    "note": "Frozen 2026-10-13, before any candidate beyond v1 existed. 58 utterances written by 12 simulated (LLM) contributors, labeled by the majority of three blind LLM annotators and cross-checked by script against the scenario cards' intended facts (0 conflicts on is_transaction, type, amount, category, date or merchant). The developer did not read the text. 1 contested item flagged annotator_disagreement, 6 more flagged out of scope. Category guide extension applied before freezing.",
+    "retired": {
+     "at": "2026-10-14T17:00:52",
+     "note": "Retired 2026-10-14. The set's failures were read after v1, v1.1 and C2 had each been run once on 2026-10-13 (README, Frozen results), so it is no longer a valid held-out set. It is now development data. Its content is unchanged."
+    }
+   }
+  ],
+  "dataset_test3.json": [
+   {
+    "sha256": "0f7189433f1b41d63b0c5907346b5d056c4bb80815f6d8261bae0fc50495ed0d",
+    "frozen_at": "2026-10-14T17:30:10",
+    "note": "Frozen 2026-10-14, before any extractor was run on it. 60 utterances written by 12 simulated (language-model) contributors answering 30 new scenario cards that over-sample hard negatives, labeled by the majority of three blind language-model annotators (unanimous on every is_transaction decision and every field) and cross-checked by script against the cards' intended facts (they differ only in category on 2 examples, the spectacles card, which stay flagged). The developer did not read the text (counts only). Six guide_gap_category flags (courier, household supplies, gifts; all labelled other by every annotator) were cleared by the category guide extension of 2026-10-14; 6 examples remain flagged (4 code-mixed, 2 spectacles). Candidates fixed before this freeze: v1 60c52dd6c5a2, v1.1 58e4fc6a3314, C2 c9db446308f2, v1.2 0e0ef1f165d4."
+   }
+  ]
+ }
+}

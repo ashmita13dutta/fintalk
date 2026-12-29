@@ -1,0 +1,12 @@
+import 64 ms; cold start (open ledger, load rules, first turn) 48 ms
+2000 turns against an on-disk SQLite file; ledger now holds 601 active entries
+per turn: mean 1.97 ms, p50 2.38, p95 4.53, p99 5.86, max 13.69
+   answer                 n=  600  p50   0.27 ms  p95   0.56 ms
+   created                n=  600  p50   3.21 ms  p95   4.88 ms
+   updated                n=  300  p50   3.16 ms  p95   5.34 ms
+   confirm_delete         n=  100  p50   0.24 ms  p95   0.42 ms
+   deleted                n=  100  p50   3.01 ms  p95   4.63 ms
+   undone                 n=  100  p50   3.21 ms  p95   4.72 ms
+   not_understood         n=  100  p50   0.14 ms  p95   0.24 ms
+   ask_amount             n=  100  p50   0.15 ms  p95   0.30 ms
+resident memory 26 MB

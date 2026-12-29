@@ -1,0 +1,5 @@
+41592b5012e8 *../../src/fintalk/understand.py
+5f7e3c84c905 *../../src/fintalk/dates.py
+907b42709a74 *../nlu_baseline/rules_v12.py
+dc746e55bef6 *v1_correction_test.json
+2026-11-13T17:14:57+05:30

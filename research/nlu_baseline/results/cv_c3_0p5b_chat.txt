@@ -1,0 +1,21 @@
+224 development examples (202 unflagged; 16 dev examples left out because they are in the prompts).
+  rules alone: v1 unsafe 21/202, fully correct 117/202; v1.2 unsafe 0/202, fully correct 201/202
+  rules_probe.json: 122 sentences, v1.2 right on 121; oov_probe.json: 43 sentences the rules cannot categorise
+model questions needed: 391 (254 event, 137 category)
+scoring took 1072 s
+OOV category probe: (right, wrong) by category threshold: {0.4: (16, 24), 0.5: (16, 24), 0.6: (14, 18), 0.7: (13, 17), 0.8: (11, 14), 0.9: (11, 7), 1.01: (0, 0)}
+
+4 of 525 settings eligible (no new unsafe example, nothing broken on v1.2, zero wrong category guesses on the probe)
+== best eligible setting for Qwen/Qwen2.5-0.5B-Instruct / chat ==
+  thresholds {'event': 1.01, 'type': 1.01, 'cat': 1.01, 'veto': 0.8}   (net help score 2)
+  on top of v1 (help): fixed 2, broken 0, new unsafe 0, unsafe removed 2 (of 202)
+  on top of v1.2 (harm): development fixed 0, broken 0, new unsafe 0; rules_probe fixed 0, broken 0
+
+== what each job contributes at that setting (on top of v1: fixed/broken/new unsafe) ==
+  without event : fixed   2, broken   0, new unsafe 0, unsafe removed 2
+  without type  : fixed   2, broken   0, new unsafe 0, unsafe removed 2
+  without cat   : fixed   2, broken   0, new unsafe 0, unsafe removed 2
+  without veto  : fixed   0, broken   0, new unsafe 0, unsafe removed 0
+  each job alone: {'event': '+0/-0 (new unsafe 0)', 'type': '+0/-0 (new unsafe 0)', 'cat': '+0/-0 (new unsafe 0)', 'veto': '+2/-0 (new unsafe 0)'}
+
+JSON: {"model": "Qwen/Qwen2.5-0.5B-Instruct", "format": "chat", "dtype": "bfloat16", "thresholds": {"event": 1.01, "type": 1.01, "cat": 1.01, "veto": 0.8}}

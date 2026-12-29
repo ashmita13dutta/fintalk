@@ -1,0 +1,49 @@
+Hi, and thank you for helping! This takes about 5 minutes.
+
+I'm testing a voice assistant that helps people keep track of their money. You just talk to it: you tell it what you spent or received, or you ask it questions. To test it properly I need to see how REAL people say these things, in their own words.
+
+Below are 10 small situations. They are made up, so just use the details given. For each one, write exactly what you would SAY to the assistant, in one go, the way you would really talk.
+
+A few rules:
+- Write it the way you would say it out loud. There is no right or wrong answer and no special format to learn.
+- One line per situation. Please don't polish it afterwards.
+- Please write it yourself. Don't use ChatGPT, Gemini or any other AI, and don't compare answers with anyone, even if yours feel odd. The natural version is exactly what I need.
+- Write in whatever way comes naturally. English is fine, and if you would normally mix in Hindi or other words, that's fine too.
+- If a situation makes no sense to you, write SKIP for it.
+- Please don't add any real personal or bank details.
+
+Your first name or a nickname (only used to name your answers file): ____________
+
+SITUATIONS
+
+B1. Yesterday you took the metro to work. The fare was 45 rupees. Tell the app.
+
+B2. Last Saturday you bought a pair of shoes at Bata for ₹2,499. Tell the app.
+
+B3. The day before yesterday you paid ₹350 at the pharmacy for medicines. Tell the app.
+
+B4. Today you paid ₹250 for something, but you'd rather not say what it was for. Tell the app the amount only.
+
+B5. Yesterday you sold your old bicycle to a neighbour for ₹3,500. Tell the app.
+
+B6. You bought groceries worth ₹600 the day before yesterday. While telling the app, you first say 'yesterday' by mistake and then correct yourself.
+
+B7. You want to find out what you spent the most money on last week. Ask the app.
+
+B8. You're planning to buy a ₹20,000 laptop next week. You haven't bought it yet. Tell the app about your plan.
+
+B9. Your friend paid for everyone's lunch today, so you paid nothing. Mention it to the app.
+
+B10. You're chatting with the app after a cricket match: it was a great game, and on the way out you bought samosas for forty rupees.
+
+
+HOW TO SEND YOUR ANSWERS
+Reply with one line per situation, starting with its number, like this:
+B1: what you would say
+B2: what you would say
+(and so on for all 10)
+
+Then add a last line:
+I wrote these myself without AI help: yes / no
+
+Thank you!

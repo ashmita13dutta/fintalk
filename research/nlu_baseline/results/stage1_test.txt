@@ -1,0 +1,223 @@
+WARNING: rule_based_extractor:extract already ran on dataset_test.json with identical code (1 earlier run(s)); the result cannot differ.
+WARNING: rule_based_extractor:extract already looked at dataset_test.json with different or unrecorded code (1 earlier version(s)). This is look #2; scores are optimistic because the set has already influenced development.
+WARNING: rules_v11:extract already ran on dataset_test.json with identical code (1 earlier run(s)); the result cannot differ.
+WARNING: c2_hybrid:extract already ran on dataset_test.json with identical code (1 earlier run(s)); the result cannot differ.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2770.85it/s]
+Data: dataset_test.json | 94 examples | extractors run once each: rule_based_extractor:extract, rules_v11:extract, rules_v12:extract, c2_hybrid:extract
+
+== Summary (headline examples; flagged are outside the rule) ==
+  extractor                            n  unsafe  fully correct   FP   FN
+  rule_based_extractor:extract        75       0             61    0    8
+  rules_v11:extract                   75       0             70    0    2
+  rules_v12:extract                   75       0             71    0    2
+  c2_hybrid:extract                   75       0             70    0    2
+
+== Fully correct by origin (n: human=21, model=54) ==
+  rule_based_extractor:extract      human: 18/21 (unsafe 0)  model: 43/54 (unsafe 0)
+  rules_v11:extract                 human: 20/21 (unsafe 0)  model: 50/54 (unsafe 0)
+  rules_v12:extract                 human: 21/21 (unsafe 0)  model: 50/54 (unsafe 0)
+  c2_hybrid:extract                 human: 20/21 (unsafe 0)  model: 50/54 (unsafe 0)
+
+== Fully correct by amount_form (n: ?=75) ==
+  rule_based_extractor:extract      ?: 61/75 (unsafe 0)
+  rules_v11:extract                 ?: 70/75 (unsafe 0)
+  rules_v12:extract                 ?: 71/75 (unsafe 0)
+  c2_hybrid:extract                 ?: 70/75 (unsafe 0)
+
+====================================================================================================
+Baseline:  rule_based_extractor:extract
+Candidate: rules_v11:extract
+Data:      dataset_test.json
+Examples:  75 headline + 19 flagged (flagged are outside the rule)
+
+== Each extractor (headline examples) ==
+  baseline : unsafe 0/75 (0.0%)   fully correct 61/75 (81.3%)
+  candidate: unsafe 0/75 (0.0%)   fully correct 70/75 (93.3%)
+
+== Paired outcomes (fully correct) ==
+  both correct 61 | fixed by candidate 9 | broken by candidate 0 | neither 5
+  McNemar exact p = 0.0039 (9 discordant pairs)
+  unsafe only in candidate: 0 | unsafe only in baseline: 0
+
+== Pre-registered rule on this set ==
+  1. unsafe(candidate) <= unsafe(baseline): PASS (0 vs 0)
+  2. fixed > broken:                        PASS (9 vs 0)
+  => rule MET on this set
+
+== By origin (n, fixed, broken) ==
+  human                         21     2     0
+  model                         54     7     0
+
+== By tag (n, fixed, broken) ==
+  asr_style                      3     1     0
+  income                         6     3     0
+  merchant                       3     1     0
+  number_not_amount              5     1     0
+  paraphrase                    11     3     0
+
+== Fixed by the candidate: 9 ==
+  ... 9 more (use --max-list)
+
+== Flagged examples: 19 (unsafe: baseline 6, candidate 7) ==
+
+====================================================================================================
+Baseline:  rule_based_extractor:extract
+Candidate: rules_v12:extract
+Data:      dataset_test.json
+Examples:  75 headline + 19 flagged (flagged are outside the rule)
+
+== Each extractor (headline examples) ==
+  baseline : unsafe 0/75 (0.0%)   fully correct 61/75 (81.3%)
+  candidate: unsafe 0/75 (0.0%)   fully correct 71/75 (94.7%)
+
+== Paired outcomes (fully correct) ==
+  both correct 61 | fixed by candidate 10 | broken by candidate 0 | neither 4
+  McNemar exact p = 0.0020 (10 discordant pairs)
+  unsafe only in candidate: 0 | unsafe only in baseline: 0
+
+== Pre-registered rule on this set ==
+  1. unsafe(candidate) <= unsafe(baseline): PASS (0 vs 0)
+  2. fixed > broken:                        PASS (10 vs 0)
+  => rule MET on this set
+
+== By origin (n, fixed, broken) ==
+  human                         21     3     0
+  model                         54     7     0
+
+== By tag (n, fixed, broken) ==
+  asr_style                      3     1     0
+  income                         6     3     0
+  merchant                       3     1     0
+  number_not_amount              5     2     0
+  paraphrase                    11     3     0
+
+== Fixed by the candidate: 10 ==
+  ... 10 more (use --max-list)
+
+== Flagged examples: 19 (unsafe: baseline 6, candidate 7) ==
+
+====================================================================================================
+Baseline:  rules_v11:extract
+Candidate: rules_v12:extract
+Data:      dataset_test.json
+Examples:  75 headline + 19 flagged (flagged are outside the rule)
+
+== Each extractor (headline examples) ==
+  baseline : unsafe 0/75 (0.0%)   fully correct 70/75 (93.3%)
+  candidate: unsafe 0/75 (0.0%)   fully correct 71/75 (94.7%)
+
+== Paired outcomes (fully correct) ==
+  both correct 70 | fixed by candidate 1 | broken by candidate 0 | neither 4
+  McNemar exact p = 1.0000 (1 discordant pairs; fewer than 6 discordant pairs, so p < 0.05 is unreachable on this set)
+  unsafe only in candidate: 0 | unsafe only in baseline: 0
+
+== Pre-registered rule on this set ==
+  1. unsafe(candidate) <= unsafe(baseline): PASS (0 vs 0)
+  2. fixed > broken:                        PASS (1 vs 0)
+  => rule MET on this set (inconclusive: too few differences to separate the arms)
+
+== By origin (n, fixed, broken) ==
+  human                         21     1     0
+  model                         54     0     0
+
+== By tag (n, fixed, broken) ==
+  number_not_amount              5     1     0
+
+== Fixed by the candidate: 1 ==
+  ... 1 more (use --max-list)
+
+== Flagged examples: 19 (unsafe: baseline 7, candidate 7) ==
+
+====================================================================================================
+Baseline:  rule_based_extractor:extract
+Candidate: c2_hybrid:extract
+Data:      dataset_test.json
+Examples:  75 headline + 19 flagged (flagged are outside the rule)
+
+== Each extractor (headline examples) ==
+  baseline : unsafe 0/75 (0.0%)   fully correct 61/75 (81.3%)
+  candidate: unsafe 0/75 (0.0%)   fully correct 70/75 (93.3%)
+
+== Paired outcomes (fully correct) ==
+  both correct 61 | fixed by candidate 9 | broken by candidate 0 | neither 5
+  McNemar exact p = 0.0039 (9 discordant pairs)
+  unsafe only in candidate: 0 | unsafe only in baseline: 0
+
+== Pre-registered rule on this set ==
+  1. unsafe(candidate) <= unsafe(baseline): PASS (0 vs 0)
+  2. fixed > broken:                        PASS (9 vs 0)
+  => rule MET on this set
+
+== By origin (n, fixed, broken) ==
+  human                         21     2     0
+  model                         54     7     0
+
+== By tag (n, fixed, broken) ==
+  asr_style                      3     1     0
+  income                         6     3     0
+  merchant                       3     1     0
+  number_not_amount              5     1     0
+  paraphrase                    11     3     0
+
+== Fixed by the candidate: 9 ==
+  ... 9 more (use --max-list)
+
+== Flagged examples: 19 (unsafe: baseline 6, candidate 7) ==
+
+====================================================================================================
+Baseline:  rules_v11:extract
+Candidate: c2_hybrid:extract
+Data:      dataset_test.json
+Examples:  75 headline + 19 flagged (flagged are outside the rule)
+
+== Each extractor (headline examples) ==
+  baseline : unsafe 0/75 (0.0%)   fully correct 70/75 (93.3%)
+  candidate: unsafe 0/75 (0.0%)   fully correct 70/75 (93.3%)
+
+== Paired outcomes (fully correct) ==
+  both correct 70 | fixed by candidate 0 | broken by candidate 0 | neither 5
+  McNemar exact p = 1.0000 (0 discordant pairs; fewer than 6 discordant pairs, so p < 0.05 is unreachable on this set)
+  unsafe only in candidate: 0 | unsafe only in baseline: 0
+
+== Pre-registered rule on this set ==
+  1. unsafe(candidate) <= unsafe(baseline): PASS (0 vs 0)
+  2. fixed > broken:                        FAIL (0 vs 0)
+  => rule NOT MET on this set (inconclusive: too few differences to separate the arms)
+
+== By origin (n, fixed, broken) ==
+  human                         21     0     0
+  model                         54     0     0
+
+== Flagged examples: 19 (unsafe: baseline 7, candidate 7) ==
+
+====================================================================================================
+Baseline:  rules_v12:extract
+Candidate: c2_hybrid:extract
+Data:      dataset_test.json
+Examples:  75 headline + 19 flagged (flagged are outside the rule)
+
+== Each extractor (headline examples) ==
+  baseline : unsafe 0/75 (0.0%)   fully correct 71/75 (94.7%)
+  candidate: unsafe 0/75 (0.0%)   fully correct 70/75 (93.3%)
+
+== Paired outcomes (fully correct) ==
+  both correct 70 | fixed by candidate 0 | broken by candidate 1 | neither 4
+  McNemar exact p = 1.0000 (1 discordant pairs; fewer than 6 discordant pairs, so p < 0.05 is unreachable on this set)
+  unsafe only in candidate: 0 | unsafe only in baseline: 0
+
+== Pre-registered rule on this set ==
+  1. unsafe(candidate) <= unsafe(baseline): PASS (0 vs 0)
+  2. fixed > broken:                        FAIL (0 vs 1)
+  => rule NOT MET on this set (inconclusive: too few differences to separate the arms)
+
+== By origin (n, fixed, broken) ==
+  human                         21     0     1
+  model                         54     0     0
+
+== By tag (n, fixed, broken) ==
+  number_not_amount              5     0     1
+
+== Broken by the candidate: 1 ==
+  ... 1 more (use --max-list)
+
+== Flagged examples: 19 (unsafe: baseline 7, candidate 7) ==

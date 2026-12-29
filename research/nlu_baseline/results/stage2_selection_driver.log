@@ -1,0 +1,9 @@
+[16:57:51] running cv_c3.py --model Qwen/Qwen2.5-0.5B-Instruct --format chat -> results/cv_c3_0p5b_chat.txt
+[17:22:54] exit code 0 after 1503 s
+[17:22:54] running compare_formats.py --model Qwen/Qwen2.5-1.5B-Instruct --n 60 --n-cat 30 -> results/compare_formats_1p5b_all.txt
+[17:46:46] exit code 0 after 1432 s
+1.5B balanced accuracy by format: {'letters': 0.81, 'words': 0.881, 'chat': 0.528}
+1.5B format chosen by the pre-registered rule: words
+[17:46:46] running cv_c3.py --model Qwen/Qwen2.5-1.5B-Instruct --format words -> results/cv_c3_1p5b_words.txt
+[19:41:45] exit code 0 after 6899 s
+stage 2 selection finished

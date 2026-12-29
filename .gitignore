@@ -1,0 +1,38 @@
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies (once a stack is chosen)
+node_modules/
+venv/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Ledger files hold what the user said and spent: never commit them
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Test and tool caches
+.pytest_cache/
+
+# Synthesized audio is regenerated from the manifest, not stored
+research/asr/*/audio/
+
+# Downloaded speech data is fetched by research/asr/download_approved.py, not stored
+research/asr/downloads/
+research/asr/fleurs_*/audio/
+research/asr/nptel_en_in/audio/
+
+# Built web page (npm run build in web/)
+web/dist/

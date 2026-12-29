@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "purpose": "Development probe for the learned category fallback: expense sentences whose item the rules' vocabulary does not know. A setting is only eligible if it makes zero wrong category guesses on this set. Never used for training and never part of a scored dataset.",
+    "written": "2026-10-13 by Claude, fresh sentences; no item comes from any dataset, scenario card or test set. Gold categories follow the annotation guide (README), 'other' for anything the guide's lists do not name.",
+    "check": "Every sentence is verified by cv_c2.py to get no category from rules_v11 (otherwise the fallback would never run on it)."
+  },
+  "items": [
+    {"utterance": "I paid 60 for a kilo of cauliflower today.", "category": "groceries"},
+    {"utterance": "bought half a kilo of paneer for 180", "category": "groceries"},
+    {"utterance": "Paid 30 for a packet of curd this morning.", "category": "groceries"},
+    {"utterance": "I spent 90 on two dozen bananas.", "category": "groceries"},
+    {"utterance": "got a tin of ghee, it was 650", "category": "groceries"},
+    {"utterance": "I paid 140 for a litre of cooking oil yesterday.", "category": "groceries"},
+    {"utterance": "bought spinach and carrots for 45 rupees", "category": "groceries"},
+    {"utterance": "Paid 85 for a bag of wheat today.", "category": "groceries"},
+
+    {"utterance": "I had a masala dosa this morning, 70 rupees.", "category": "food"},
+    {"utterance": "paid 60 for a plate of momos", "category": "food"},
+    {"utterance": "I spent 110 on a bowl of noodles yesterday.", "category": "food"},
+    {"utterance": "had a glass of lassi for 40", "category": "food"},
+    {"utterance": "Paid 95 for paratha at a dhaba today.", "category": "food"},
+    {"utterance": "bought a box of sweets for 300", "category": "food"},
+    {"utterance": "I paid 50 for coconut water.", "category": "food"},
+    {"utterance": "spent 220 on kebabs last night", "category": "food"},
+
+    {"utterance": "I paid 25 for the ferry ticket this morning.", "category": "transport"},
+    {"utterance": "boat ride across the river, 60 rupees", "category": "transport"},
+    {"utterance": "Paid 30 for parking near the temple today.", "category": "transport"},
+    {"utterance": "I paid 250 for the airport shuttle yesterday.", "category": "transport"},
+    {"utterance": "took a tempo to the market, paid 20", "category": "transport"},
+
+    {"utterance": "I bought sunglasses for 450 today.", "category": "shopping"},
+    {"utterance": "paid 700 for a leather wallet", "category": "shopping"},
+    {"utterance": "Bought a belt for 350 yesterday.", "category": "shopping"},
+    {"utterance": "I spent 120 on a pair of socks.", "category": "shopping"},
+    {"utterance": "got an umbrella for 280", "category": "shopping"},
+    {"utterance": "Paid 600 for a dupatta this afternoon.", "category": "shopping"},
+
+    {"utterance": "I paid 800 for cricket match tickets yesterday.", "category": "entertainment"},
+    {"utterance": "entry to the amusement park was 500 rupees", "category": "entertainment"},
+    {"utterance": "Paid 100 for museum tickets today.", "category": "entertainment"},
+    {"utterance": "I spent 300 on bowling last night.", "category": "entertainment"},
+    {"utterance": "bought a video game for 1500", "category": "entertainment"},
+    {"utterance": "paid 400 for karaoke night", "category": "entertainment"},
+
+    {"utterance": "I bought a pressure cooker for 1800 today.", "category": "other"},
+    {"utterance": "bought a lottery ticket for 100", "category": "other"},
+    {"utterance": "Paid 600 for the vet visit for my dog yesterday.", "category": "other"},
+    {"utterance": "I spent 350 on dog food.", "category": "other"},
+    {"utterance": "got paint for the wall, 2200", "category": "other"},
+    {"utterance": "Paid 40 for photocopies this morning.", "category": "other"},
+    {"utterance": "I paid 120 for courier charges.", "category": "other"},
+    {"utterance": "paid a lawyer 3000 for a consultation", "category": "other"},
+
+    {"utterance": "I paid 450 for cable tv charges this month, today.", "category": "utilities"},
+    {"utterance": "paid the landline bill, 380", "category": "utilities"},
+    {"utterance": "I paid 600 for a water tanker yesterday.", "category": "utilities"}
+  ]
+}

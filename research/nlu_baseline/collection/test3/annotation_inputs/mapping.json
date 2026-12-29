@@ -1,0 +1,542 @@
+[
+ {
+  "set": "test3",
+  "alias": "sim47_llm",
+  "card": "L9",
+  "utterance": "today i have drunk full 3 litres of water",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 1
+ },
+ {
+  "set": "test3",
+  "alias": "sim48_llm",
+  "card": "J2",
+  "utterance": "maagchya Wednesday la I go Delhi to Jaipur in aeroplane, ticket ₹4,800. first time I sit in flight, ears was paining so much",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 2
+ },
+ {
+  "set": "test3",
+  "alias": "sim40_llm",
+  "card": "K7",
+  "utterance": "okay um the milk bill basically, normally every month it comes around nineteen fifty like that",
+  "wave": 1,
+  "number_style": "words",
+  "n": 3
+ },
+ {
+  "set": "test3",
+  "alias": "sim42_llm",
+  "card": "J7",
+  "utterance": "Hi, sorry, could you please check how much amount went out for grocery last week?",
+  "wave": 1,
+  "number_style": "words",
+  "n": 4
+ },
+ {
+  "set": "test3",
+  "alias": "sim38_llm",
+  "card": "L3",
+  "utterance": "hey, cousin gave 2600 today, marriage gift",
+  "wave": 1,
+  "number_style": "words",
+  "n": 5
+ },
+ {
+  "set": "test3",
+  "alias": "sim39_llm",
+  "card": "L10",
+  "utterance": "Achha, you know the match... thirty eight thousand people came, in the stadium! Imagine.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 6
+ },
+ {
+  "set": "test3",
+  "alias": "sim45_llm",
+  "card": "K3",
+  "utterance": "Bought new spectacles yesterday, how much it was... forgot, don't remember the amount",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 7
+ },
+ {
+  "set": "test3",
+  "alias": "sim41_llm",
+  "card": "J4",
+  "utterance": "hey, highway dhaba dinner tonight, 275 rupees",
+  "wave": 1,
+  "number_style": "words",
+  "n": 8
+ },
+ {
+  "set": "test3",
+  "alias": "sim48_llm",
+  "card": "J3",
+  "utterance": "aaj mobile bill bharla online, 699. dada show me how to pay in phone, first time I do myself only",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 9
+ },
+ {
+  "set": "test3",
+  "alias": "sim48_llm",
+  "card": "J1",
+  "utterance": "hello? you listening na? ok... today morning I buy 1 kilo apple and 1 litre doodh, 230 rupees total. apple so costly now baap re",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 10
+ },
+ {
+  "set": "test3",
+  "alias": "sim42_llm",
+  "card": "J10",
+  "utterance": "It was a rainy evening, and the bijli was gone for one hour, so I paid one hundred five rupees only for candles and matches from the corner shop.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 11
+ },
+ {
+  "set": "test3",
+  "alias": "sim44_llm",
+  "card": "J7",
+  "utterance": "Hi, um, could you please tell me how much I spent on grocery stuff last week? Thank you.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 12
+ },
+ {
+  "set": "test3",
+  "alias": "sim46_llm",
+  "card": "L1",
+  "utterance": "Okay, please note this down, last Sunday I placed one grocery order on BigBasket, 1450 rupees only.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 13
+ },
+ {
+  "set": "test3",
+  "alias": "sim37_llm",
+  "card": "K5",
+  "utterance": "Today I got my mobile screen changed, it was forty seven hundred rupees.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 14
+ },
+ {
+  "set": "test3",
+  "alias": "sim38_llm",
+  "card": "L1",
+  "utterance": "hey, bigbasket groceries last sunday, 1450",
+  "wave": 1,
+  "number_style": "words",
+  "n": 15
+ },
+ {
+  "set": "test3",
+  "alias": "sim37_llm",
+  "card": "K2",
+  "utterance": "On the fifth of June I paid two thousand seven hundred and fifty rupees, it was for my daughter's exam fees.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 16
+ },
+ {
+  "set": "test3",
+  "alias": "sim37_llm",
+  "card": "K1",
+  "utterance": "So today I went to the village fair, ate one plate chaat, it cost sixty rupees.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 17
+ },
+ {
+  "set": "test3",
+  "alias": "sim46_llm",
+  "card": "L4",
+  "utterance": "Note this down, today in the morning I went to the airport by bus, ticket was 125 rupees only.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 18
+ },
+ {
+  "set": "test3",
+  "alias": "sim39_llm",
+  "card": "L8",
+  "utterance": "The lunch... the lunch entry has come as one forty five, but actually it is one seventy five. Please correct it.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 19
+ },
+ {
+  "set": "test3",
+  "alias": "sim44_llm",
+  "card": "J6",
+  "utterance": "Um yesterday I paid the courier guy like ₹115, no wait, sorry ₹135, can you note it down?",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 20
+ },
+ {
+  "set": "test3",
+  "alias": "sim44_llm",
+  "card": "J9",
+  "utterance": "Haha random, but I cycled 12 km today, um, just for fun.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 21
+ },
+ {
+  "set": "test3",
+  "alias": "sim47_llm",
+  "card": "L8",
+  "utterance": "lunch entry 145 is galat please correct it to 175",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 22
+ },
+ {
+  "set": "test3",
+  "alias": "sim45_llm",
+  "card": "K5",
+  "utterance": "Mobile screen, the display I mean, got it changed today, 4700",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 23
+ },
+ {
+  "set": "test3",
+  "alias": "sim37_llm",
+  "card": "K3",
+  "utterance": "Yesterday I purchased new glasses, I am not able to recall the exact amount right now.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 24
+ },
+ {
+  "set": "test3",
+  "alias": "sim38_llm",
+  "card": "L2",
+  "utterance": "hey, cab with friend, we split it, my half 190",
+  "wave": 1,
+  "number_style": "words",
+  "n": 25
+ },
+ {
+  "set": "test3",
+  "alias": "sim40_llm",
+  "card": "K9",
+  "utterance": "okay so my sister, she bought one fridge, um, fifty eight thousand she paid, basically",
+  "wave": 1,
+  "number_style": "words",
+  "n": 26
+ },
+ {
+  "set": "test3",
+  "alias": "sim39_llm",
+  "card": "L9",
+  "utterance": "Um, this is nothing to do with money, I know... but I had three litres of water today. Three litres! Good, no?",
+  "wave": 1,
+  "number_style": "words",
+  "n": 27
+ },
+ {
+  "set": "test3",
+  "alias": "sim41_llm",
+  "card": "J5",
+  "utterance": "hey, airline refund came today, 1150, for that cancelled ticket",
+  "wave": 1,
+  "number_style": "words",
+  "n": 28
+ },
+ {
+  "set": "test3",
+  "alias": "sim38_llm",
+  "card": "L4",
+  "utterance": "hey, rs 125, bus ticket to airport this morning",
+  "wave": 1,
+  "number_style": "words",
+  "n": 29
+ },
+ {
+  "set": "test3",
+  "alias": "sim43_llm",
+  "card": "K7",
+  "utterance": "Um, my paal bill normally comes to 1950 per month, like that only",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 30
+ },
+ {
+  "set": "test3",
+  "alias": "sim39_llm",
+  "card": "L6",
+  "utterance": "Hello... please show me my earning for this month, how much I got, I mean. Thank you.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 31
+ },
+ {
+  "set": "test3",
+  "alias": "sim42_llm",
+  "card": "J6",
+  "utterance": "Kal I paid the courier, uh, one hundred fifteen, no sorry, one hundred thirty five rupees only.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 32
+ },
+ {
+  "set": "test3",
+  "alias": "sim47_llm",
+  "card": "L6",
+  "utterance": "kindly show my income of this month",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 33
+ },
+ {
+  "set": "test3",
+  "alias": "sim48_llm",
+  "card": "J5",
+  "utterance": "today refund come from airline, 1150, for the cancel ticket. I was thinking paise gone only... ok note kar na",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 34
+ },
+ {
+  "set": "test3",
+  "alias": "sim44_llm",
+  "card": "J10",
+  "utterance": "Okay so it was a rainy evening, um, and the current went off for like 1 hour, so I paid ₹105 for candles and matchbox at the corner dokan.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 35
+ },
+ {
+  "set": "test3",
+  "alias": "sim37_llm",
+  "card": "K4",
+  "utterance": "Last week I spent a good amount on Diwali gifts, but I would rather not disclose the figure.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 36
+ },
+ {
+  "set": "test3",
+  "alias": "sim40_llm",
+  "card": "K6",
+  "utterance": "um hello, okay so basically last Saturday I took tickets for kabaddi match, like sixteen fifty it was, you write that",
+  "wave": 1,
+  "number_style": "words",
+  "n": 37
+ },
+ {
+  "set": "test3",
+  "alias": "sim40_llm",
+  "card": "K8",
+  "utterance": "um can you like remind me next week for property tax, seven thousand two hundred I have to pay, you can do reminder?",
+  "wave": 1,
+  "number_style": "words",
+  "n": 38
+ },
+ {
+  "set": "test3",
+  "alias": "sim45_llm",
+  "card": "K2",
+  "utterance": "Paid my daughter exam fees, 2750, that was on 5th... 5th June",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 39
+ },
+ {
+  "set": "test3",
+  "alias": "sim42_llm",
+  "card": "J9",
+  "utterance": "Just for fun, today I went cycling, twelve kilometres only.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 40
+ },
+ {
+  "set": "test3",
+  "alias": "sim40_llm",
+  "card": "K10",
+  "utterance": "um that sofa, like if I take that one it will be thirty two thousand, basically thirty two thousand it will cost",
+  "wave": 1,
+  "number_style": "words",
+  "n": 41
+ },
+ {
+  "set": "test3",
+  "alias": "sim42_llm",
+  "card": "J8",
+  "utterance": "Actually, the credit card bill is still lying unpaid, I didn't do it yet.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 42
+ },
+ {
+  "set": "test3",
+  "alias": "sim48_llm",
+  "card": "J4",
+  "utterance": "tonight dinner at one dhaba, highway wala, I pay 275 rupees. food khup tikhat but tasty, my mouth still burning",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 43
+ },
+ {
+  "set": "test3",
+  "alias": "sim47_llm",
+  "card": "L10",
+  "utterance": "arre 38,000 people were there in the stadium for the match",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 44
+ },
+ {
+  "set": "test3",
+  "alias": "sim46_llm",
+  "card": "L3",
+  "utterance": "Add this one, today I received 2,600 rupees only from my cousin, as a wedding gift.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 45
+ },
+ {
+  "set": "test3",
+  "alias": "sim43_llm",
+  "card": "K9",
+  "utterance": "My sister bought fridge for 58k, um, like, just note that",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 46
+ },
+ {
+  "set": "test3",
+  "alias": "sim41_llm",
+  "card": "J1",
+  "utterance": "hey, 1 kilo apple and 1 litre milk this morning, 230 total",
+  "wave": 1,
+  "number_style": "words",
+  "n": 47
+ },
+ {
+  "set": "test3",
+  "alias": "sim41_llm",
+  "card": "J3",
+  "utterance": "hey mobile bill 699, paid online today",
+  "wave": 1,
+  "number_style": "words",
+  "n": 48
+ },
+ {
+  "set": "test3",
+  "alias": "sim45_llm",
+  "card": "K1",
+  "utterance": "Today at the fair... the village fair, one plate chaat, 60 rupees",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 49
+ },
+ {
+  "set": "test3",
+  "alias": "sim41_llm",
+  "card": "J2",
+  "utterance": "hey, delhi to jaipur flight last wednesday, 4800",
+  "wave": 1,
+  "number_style": "words",
+  "n": 50
+ },
+ {
+  "set": "test3",
+  "alias": "sim43_llm",
+  "card": "K8",
+  "utterance": "Hey, seri, can you remind me next week for property tax, its 7200 rupees",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 51
+ },
+ {
+  "set": "test3",
+  "alias": "sim44_llm",
+  "card": "J8",
+  "utterance": "Um so, I haven't paid my credit card bill yet, like, I still have to, basically.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 52
+ },
+ {
+  "set": "test3",
+  "alias": "sim43_llm",
+  "card": "K6",
+  "utterance": "Hey, um, last Saturday only I paid 1650 for kabaddi match tickets, basically note it down",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 53
+ },
+ {
+  "set": "test3",
+  "alias": "sim47_llm",
+  "card": "L7",
+  "utterance": "please delete taxi entry of yesterday",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 54
+ },
+ {
+  "set": "test3",
+  "alias": "sim38_llm",
+  "card": "L5",
+  "utterance": "hey, bought a watch last week, 2350 rupees",
+  "wave": 1,
+  "number_style": "words",
+  "n": 55
+ },
+ {
+  "set": "test3",
+  "alias": "sim46_llm",
+  "card": "L5",
+  "utterance": "Please add, I purchased one wristwatch last week, ₹2,350 only.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 56
+ },
+ {
+  "set": "test3",
+  "alias": "sim45_llm",
+  "card": "K4",
+  "utterance": "Deepavali gifts last week, spent a lot... how much, that I'm not saying",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 57
+ },
+ {
+  "set": "test3",
+  "alias": "sim39_llm",
+  "card": "L7",
+  "utterance": "Sorry, can you please delete the taxi entry of yesterday... that one only.",
+  "wave": 1,
+  "number_style": "words",
+  "n": 58
+ },
+ {
+  "set": "test3",
+  "alias": "sim43_llm",
+  "card": "K10",
+  "utterance": "Hey, if I buy that sofa, um, it will cost 32000 rupees, like, just so you know",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 59
+ },
+ {
+  "set": "test3",
+  "alias": "sim46_llm",
+  "card": "L2",
+  "utterance": "Kindly add cab fare 190 rupees only, I and my friend took one cab, total was 380 so we did half-half.",
+  "wave": 2,
+  "number_style": "digits",
+  "n": 60
+ }
+]

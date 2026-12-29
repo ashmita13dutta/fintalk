@@ -1,0 +1,8 @@
+
+== base (int8, beam 5): load 1.1 s, peak memory 575 MB, free RAM at start 3.26 GB ==
+  auto   en_hi_voice  n= 63  WER 0.214  CER 0.109  RTF 1.91  median 5.01 s  p95 20.18 s  language 34/63  amount kept 25 lost 17 CHANGED 2 invented 0 (no amount either side 19)  same result 37/63
+  auto   en_us_voice  n= 63  WER 0.011  CER 0.004  RTF 1.89  median 4.83 s  p95 21.70 s  language 63/63  amount kept 42 lost 0 CHANGED 1 invented 0 (no amount either side 20)  same result 61/63
+  auto   hi_hi_voice  n= 20  WER 1.033  CER 0.877  RTF 52.34  median 68.50 s  p95 450.59 s  language 19/20  gold amount as digits 3/16  output script {'arabic': 15, 'latin': 5}
+  forced en_hi_voice  n= 63  WER 0.187  CER 0.091  RTF 0.79  median 2.95 s  p95 4.75 s  amount kept 28 lost 13 CHANGED 3 invented 0 (no amount either side 19)  same result 42/63
+  forced en_us_voice  n= 63  WER 0.011  CER 0.004  RTF 0.94  median 2.94 s  p95 4.57 s  amount kept 42 lost 0 CHANGED 1 invented 0 (no amount either side 20)  same result 61/63
+  forced hi_hi_voice  n= 20  WER 1.033  CER 0.879  RTF 0.90  median 3.07 s  p95 3.59 s  gold amount as digits 3/16  output script {'arabic': 15, 'latin': 5}

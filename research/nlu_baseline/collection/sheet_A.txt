@@ -1,0 +1,49 @@
+Hi, and thank you for helping! This takes about 5 minutes.
+
+I'm testing a voice assistant that helps people keep track of their money. You just talk to it: you tell it what you spent or received, or you ask it questions. To test it properly I need to see how REAL people say these things, in their own words.
+
+Below are 10 small situations. They are made up, so just use the details given. For each one, write exactly what you would SAY to the assistant, in one go, the way you would really talk.
+
+A few rules:
+- Write it the way you would say it out loud. There is no right or wrong answer and no special format to learn.
+- One line per situation. Please don't polish it afterwards.
+- Please write it yourself. Don't use ChatGPT, Gemini or any other AI, and don't compare answers with anyone, even if yours feel odd. The natural version is exactly what I need.
+- Write in whatever way comes naturally. English is fine, and if you would normally mix in Hindi or other words, that's fine too.
+- If a situation makes no sense to you, write SKIP for it.
+- Please don't add any real personal or bank details.
+
+Your first name or a nickname (only used to name your answers file): ____________
+
+SITUATIONS
+
+A1. This morning you bought onions and potatoes at the local market. It came to ninety rupees. Tell the app.
+
+A2. This evening you paid your electricity bill online: ₹1,800. Tell the app.
+
+A3. On your way home today you put ₹500 of petrol in your bike. Tell the app.
+
+A4. You bought vegetables today, but you can't remember how much you paid. Tell the app about the purchase anyway.
+
+A5. Your salary of ₹45,000 reached your bank account today. Tell the app.
+
+A6. Today an auto ride cost you ₹100. While telling the app, you first say 80 by mistake and then correct yourself.
+
+A7. You want to know how much you spent on food this month. Ask the app.
+
+A8. You made an entry earlier today by mistake and you want it removed. Tell the app.
+
+A9. You're chatting with the app about how expensive vegetables have become lately. You are not asking it to save anything.
+
+A10. You're telling the app about your day: you went to the mall with a friend, it was really crowded, and you bought a T-shirt for ₹899. Say it the way you'd tell a friend.
+
+
+HOW TO SEND YOUR ANSWERS
+Reply with one line per situation, starting with its number, like this:
+A1: what you would say
+A2: what you would say
+(and so on for all 10)
+
+Then add a last line:
+I wrote these myself without AI help: yes / no
+
+Thank you!

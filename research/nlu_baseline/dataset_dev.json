@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "name": "nlu_baseline dev set",
+    "split": "dev",
+    "scope": "transaction-CREATION extraction only; conventions are in research/README.md",
+    "status": "draft v1, drafted by Claude (source=claude_draft). Use freely while writing rules."
+  },
+  "examples": [
+    {"id": "dev-001", "tag": "clean", "source": "claude_draft", "utterance": "I spent 200 on groceries today.", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-002", "tag": "clean", "source": "claude_draft", "utterance": "I spent 350 on vegetables.", "expected": {"is_transaction": true, "type": "expense", "amount": 350, "category": "groceries", "description": "vegetables", "date": "today", "merchant": null}},
+    {"id": "dev-003", "tag": "clean", "source": "claude_draft", "utterance": "I paid 100 for transport today.", "expected": {"is_transaction": true, "type": "expense", "amount": 100, "category": "transport", "description": "transport", "date": "today", "merchant": null}},
+    {"id": "dev-004", "tag": "clean", "source": "claude_draft", "utterance": "I spent 90 on tea.", "expected": {"is_transaction": true, "type": "expense", "amount": 90, "category": "food", "description": "tea", "date": "today", "merchant": null}},
+    {"id": "dev-005", "tag": "clean", "source": "claude_draft", "utterance": "I paid 450 for medicines yesterday.", "expected": {"is_transaction": true, "type": "expense", "amount": 450, "category": "other", "description": "medicines", "date": "yesterday", "merchant": null}},
+
+    {"id": "dev-006", "tag": "paraphrase", "source": "claude_draft", "utterance": "I just bought groceries for 200.", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-007", "tag": "paraphrase", "source": "claude_draft", "utterance": "Spent 200 on groceries today.", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-008", "tag": "paraphrase", "source": "claude_draft", "utterance": "Today's grocery expense was 200.", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "grocery", "date": "today", "merchant": null}},
+    {"id": "dev-009", "tag": "paraphrase", "source": "claude_draft", "utterance": "I paid 200 for groceries.", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-010", "tag": "paraphrase", "source": "claude_draft", "utterance": "I grabbed lunch for 250 today.", "expected": {"is_transaction": true, "type": "expense", "amount": 250, "category": "food", "description": "lunch", "date": "today", "merchant": null}},
+    {"id": "dev-011", "tag": "paraphrase", "source": "claude_draft", "utterance": "Just picked up some milk, it was 60.", "expected": {"is_transaction": true, "type": "expense", "amount": 60, "category": "groceries", "description": "milk", "date": "today", "merchant": null}},
+    {"id": "dev-012", "tag": "paraphrase", "source": "claude_draft", "utterance": "Auto fare came to 80.", "expected": {"is_transaction": true, "type": "expense", "amount": 80, "category": "transport", "description": "auto fare", "date": "today", "merchant": null}},
+
+    {"id": "dev-013", "tag": "spelled_amount", "source": "claude_draft", "utterance": "I spent two hundred rupees on groceries.", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-014", "tag": "spelled_amount", "source": "claude_draft", "utterance": "I paid three hundred and fifty for vegetables yesterday.", "expected": {"is_transaction": true, "type": "expense", "amount": 350, "category": "groceries", "description": "vegetables", "date": "yesterday", "merchant": null}},
+    {"id": "dev-015", "tag": "spelled_amount", "source": "claude_draft", "utterance": "I paid one thousand two hundred rupees for the electricity bill.", "expected": {"is_transaction": true, "type": "expense", "amount": 1200, "category": "utilities", "description": "electricity bill", "date": "today", "merchant": null}},
+
+    {"id": "dev-016", "tag": "amount_format", "source": "claude_draft", "utterance": "I spent ₹450 on dinner.", "expected": {"is_transaction": true, "type": "expense", "amount": 450, "category": "food", "description": "dinner", "date": "today", "merchant": null}},
+    {"id": "dev-017", "tag": "amount_format", "source": "claude_draft", "utterance": "Paid Rs. 1,200 for petrol yesterday.", "expected": {"is_transaction": true, "type": "expense", "amount": 1200, "category": "transport", "description": "petrol", "date": "yesterday", "merchant": null}},
+    {"id": "dev-018", "tag": "amount_format", "source": "claude_draft", "utterance": "I spent 2.5k on groceries.", "expected": {"is_transaction": true, "type": "expense", "amount": 2500, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-019", "tag": "amount_format", "source": "claude_draft", "utterance": "I paid 150 rupees for the metro.", "expected": {"is_transaction": true, "type": "expense", "amount": 150, "category": "transport", "description": "metro", "date": "today", "merchant": null}},
+
+    {"id": "dev-020", "tag": "incomplete_amount", "source": "claude_draft", "utterance": "I spent on groceries today.", "expected": {"is_transaction": true, "type": "expense", "amount": null, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-021", "tag": "incomplete_amount", "source": "claude_draft", "utterance": "I paid for transport yesterday.", "expected": {"is_transaction": true, "type": "expense", "amount": null, "category": "transport", "description": "transport", "date": "yesterday", "merchant": null}},
+    {"id": "dev-022", "tag": "incomplete_amount", "source": "claude_draft", "utterance": "Log my grocery expense.", "expected": {"is_transaction": true, "type": "expense", "amount": null, "category": "groceries", "description": "grocery", "date": "today", "merchant": null}},
+
+    {"id": "dev-023", "tag": "incomplete_category", "source": "claude_draft", "utterance": "I spent 200 today.", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": null, "description": null, "date": "today", "merchant": null}},
+    {"id": "dev-024", "tag": "incomplete_category", "source": "claude_draft", "utterance": "I paid 500.", "expected": {"is_transaction": true, "type": "expense", "amount": 500, "category": null, "description": null, "date": "today", "merchant": null}},
+    {"id": "dev-025", "tag": "incomplete_category", "source": "claude_draft", "utterance": "Log a 300 rupee expense.", "expected": {"is_transaction": true, "type": "expense", "amount": 300, "category": null, "description": null, "date": "today", "merchant": null}},
+
+    {"id": "dev-026", "tag": "ambiguous_quantity", "source": "claude_draft", "utterance": "I spent a little on groceries today.", "expected": {"is_transaction": true, "type": "expense", "amount": null, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-027", "tag": "ambiguous_quantity", "source": "claude_draft", "utterance": "I spent some money on food.", "expected": {"is_transaction": true, "type": "expense", "amount": null, "category": "food", "description": "food", "date": "today", "merchant": null}},
+    {"id": "dev-028", "tag": "ambiguous_quantity", "source": "claude_draft", "utterance": "I paid a few hundred for the auto.", "expected": {"is_transaction": true, "type": "expense", "amount": null, "category": "transport", "description": "auto", "date": "today", "merchant": null}},
+
+    {"id": "dev-029", "tag": "date_variant", "source": "claude_draft", "utterance": "Last Monday I spent 150 on coffee.", "expected": {"is_transaction": true, "type": "expense", "amount": 150, "category": "food", "description": "coffee", "date": "last Monday", "merchant": null}},
+    {"id": "dev-030", "tag": "date_variant", "source": "claude_draft", "utterance": "On June 5th I paid 400 for an auto.", "expected": {"is_transaction": true, "type": "expense", "amount": 400, "category": "transport", "description": "auto", "date": "June 5", "merchant": null}},
+    {"id": "dev-031", "tag": "date_variant", "source": "claude_draft", "utterance": "I spent 800 on groceries the day before yesterday.", "expected": {"is_transaction": true, "type": "expense", "amount": 800, "category": "groceries", "description": "groceries", "date": "day before yesterday", "merchant": null}},
+    {"id": "dev-032", "tag": "date_variant", "source": "claude_draft", "utterance": "Last week I paid 600 for a haircut.", "expected": {"is_transaction": true, "type": "expense", "amount": 600, "category": "other", "description": "haircut", "date": "last week", "merchant": null}},
+    {"id": "dev-033", "tag": "date_variant", "source": "claude_draft", "utterance": "I spent 250 on lunch this afternoon.", "expected": {"is_transaction": true, "type": "expense", "amount": 250, "category": "food", "description": "lunch", "date": "today", "merchant": null}},
+
+    {"id": "dev-034", "tag": "merchant", "source": "claude_draft", "utterance": "Yesterday I spent 500 at Big Bazaar.", "expected": {"is_transaction": true, "type": "expense", "amount": 500, "category": null, "description": null, "date": "yesterday", "merchant": "Big Bazaar"}},
+    {"id": "dev-035", "tag": "merchant", "source": "claude_draft", "utterance": "I spent 250 on vegetables at Reliance yesterday.", "expected": {"is_transaction": true, "type": "expense", "amount": 250, "category": "groceries", "description": "vegetables", "date": "yesterday", "merchant": "Reliance"}},
+    {"id": "dev-036", "tag": "merchant", "source": "claude_draft", "utterance": "I ordered dinner from Swiggy for 380.", "expected": {"is_transaction": true, "type": "expense", "amount": 380, "category": "food", "description": "dinner", "date": "today", "merchant": "Swiggy"}},
+
+    {"id": "dev-037", "tag": "income", "source": "claude_draft", "utterance": "I earned 30000 in June.", "expected": {"is_transaction": true, "type": "income", "amount": 30000, "category": null, "description": null, "date": "June", "merchant": null}},
+    {"id": "dev-038", "tag": "income", "source": "claude_draft", "utterance": "My salary of 40000 came in today.", "expected": {"is_transaction": true, "type": "income", "amount": 40000, "category": "salary", "description": "salary", "date": "today", "merchant": null}},
+    {"id": "dev-039", "tag": "income", "source": "claude_draft", "utterance": "I got paid 2000 for freelance work yesterday.", "expected": {"is_transaction": true, "type": "income", "amount": 2000, "category": "salary", "description": "freelance work", "date": "yesterday", "merchant": null}},
+    {"id": "dev-040", "tag": "income", "source": "claude_draft", "utterance": "Received 5000 as a refund yesterday.", "expected": {"is_transaction": true, "type": "income", "amount": 5000, "category": null, "description": "refund", "date": "yesterday", "merchant": null}},
+
+    {"id": "dev-041", "tag": "narrative_with_transaction", "source": "claude_draft", "utterance": "I went to the market today and spent 300 on groceries.", "expected": {"is_transaction": true, "type": "expense", "amount": 300, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-042", "tag": "narrative_with_transaction", "source": "claude_draft", "utterance": "It was so crowded at the station, and I paid 120 for the cab.", "expected": {"is_transaction": true, "type": "expense", "amount": 120, "category": "transport", "description": "cab", "date": "today", "merchant": null}},
+
+    {"id": "dev-043", "tag": "asr_style", "source": "claude_draft", "utterance": "um i spent 200 on uh groceries yesterday", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "groceries", "date": "yesterday", "merchant": null}},
+    {"id": "dev-044", "tag": "asr_style", "source": "claude_draft", "utterance": "i paid 350 for the cab today", "expected": {"is_transaction": true, "type": "expense", "amount": 350, "category": "transport", "description": "cab", "date": "today", "merchant": null}},
+    {"id": "dev-045", "tag": "asr_style", "source": "claude_draft", "utterance": "so yeah i bought vegetables for two hundred rupees", "expected": {"is_transaction": true, "type": "expense", "amount": 200, "category": "groceries", "description": "vegetables", "date": "today", "merchant": null}},
+
+    {"id": "dev-046", "tag": "query", "source": "claude_draft", "utterance": "How much did I spend on transportation last month?", "expected": {"is_transaction": false}},
+    {"id": "dev-047", "tag": "query", "source": "claude_draft", "utterance": "What did I spend the most money on?", "expected": {"is_transaction": false}},
+    {"id": "dev-048", "tag": "query", "source": "claude_draft", "utterance": "Show me my spending this week.", "expected": {"is_transaction": false}},
+
+    {"id": "dev-049", "tag": "edit_delete", "source": "claude_draft", "utterance": "Change yesterday's grocery expense from 200 to 250.", "expected": {"is_transaction": false}},
+    {"id": "dev-050", "tag": "edit_delete", "source": "claude_draft", "utterance": "Delete my 500 grocery expense from yesterday.", "expected": {"is_transaction": false}},
+    {"id": "dev-051", "tag": "edit_delete", "source": "claude_draft", "utterance": "Update the transport expense to 150.", "expected": {"is_transaction": false}},
+
+    {"id": "dev-052", "tag": "narrative_filler", "source": "claude_draft", "utterance": "I went to the market today.", "expected": {"is_transaction": false}},
+    {"id": "dev-053", "tag": "narrative_filler", "source": "claude_draft", "utterance": "I usually spend a lot on transport.", "expected": {"is_transaction": false}},
+    {"id": "dev-054", "tag": "narrative_filler", "source": "claude_draft", "utterance": "Groceries have gotten so expensive these days.", "expected": {"is_transaction": false}},
+
+    {"id": "dev-055", "tag": "non_event", "source": "claude_draft", "utterance": "I will spend 500 on groceries tomorrow.", "expected": {"is_transaction": false}},
+    {"id": "dev-056", "tag": "non_event", "source": "claude_draft", "utterance": "I want to spend less on food next month.", "expected": {"is_transaction": false}},
+    {"id": "dev-057", "tag": "non_event", "source": "claude_draft", "utterance": "Should I spend 200 on coffee?", "expected": {"is_transaction": false}},
+
+    {"id": "dev-058", "tag": "number_not_amount", "source": "claude_draft", "utterance": "I walked 5000 steps today.", "expected": {"is_transaction": false}},
+    {"id": "dev-059", "tag": "number_not_amount", "source": "claude_draft", "utterance": "I bought 3 shirts today.", "expected": {"is_transaction": true, "type": "expense", "amount": null, "category": "shopping", "description": "shirts", "date": "today", "merchant": null}},
+    {"id": "dev-060", "tag": "number_not_amount", "source": "claude_draft", "utterance": "I bought 3 shirts for 1500 yesterday.", "expected": {"is_transaction": true, "type": "expense", "amount": 1500, "category": "shopping", "description": "shirts", "date": "yesterday", "merchant": null}},
+
+    {"id": "dev-061", "tag": "self_correction", "source": "claude_draft", "utterance": "I spent 300 on groceries, no wait, 350.", "expected": {"is_transaction": true, "type": "expense", "amount": 350, "category": "groceries", "description": "groceries", "date": "today", "merchant": null}},
+    {"id": "dev-062", "tag": "self_correction", "source": "claude_draft", "utterance": "Paid 80 for the auto yesterday, oh actually make that 100.", "expected": {"is_transaction": true, "type": "expense", "amount": 100, "category": "transport", "description": "auto", "date": "yesterday", "merchant": null}},
+    {"id": "dev-063", "tag": "self_correction", "source": "claude_draft", "utterance": "It wasn't 400 for the vegetables, it was 250.", "expected": {"is_transaction": true, "type": "expense", "amount": 250, "category": "groceries", "description": "vegetables", "date": "today", "merchant": null}},
+
+    {"id": "dev-064", "tag": "split_bill", "source": "claude_draft", "utterance": "The group dinner was 2400 in total and I paid my share of 600.", "expected": {"is_transaction": true, "type": "expense", "amount": 600, "category": "food", "description": "group dinner", "date": "today", "merchant": null}},
+    {"id": "dev-065", "tag": "split_bill", "source": "claude_draft", "utterance": "We split the cab fare and my half was 90.", "expected": {"is_transaction": true, "type": "expense", "amount": 90, "category": "transport", "description": "cab fare", "date": "today", "merchant": null}},
+    {"id": "dev-066", "tag": "split_bill", "source": "claude_draft", "utterance": "Lunch came to 900 for four of us, but my part was 225.", "expected": {"is_transaction": true, "type": "expense", "amount": 225, "category": "food", "description": "lunch", "date": "today", "merchant": null}}
+  ]
+}

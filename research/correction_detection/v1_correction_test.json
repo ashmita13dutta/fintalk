@@ -1,0 +1,418 @@
+{
+ "meta": {
+  "source": "v1 backend/dataset.json (archived 2026-06-25), template-generated, synthetic",
+  "rows_in_source": 300,
+  "unique_texts": 192,
+  "templates": 134
+ },
+ "items": [
+  {
+   "text": "record 100 rupees for dinner",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 200 rupees for dinner",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 50 rupees for dinner",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 800 for cab",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 500 for cab",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 1500 for cab",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I spent 2000 on food",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought electricity bill for 200",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought electricity bill for 50",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 300 for dinner",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 1000 for dinner",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 500 lunch",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 50 lunch",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 1500 lunch",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought medicine for 100",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought medicine for 50",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "spent 150 on Salary",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 200 rupees for milk",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 150 rupees for rent",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 800 uber",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 500 uber",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 300 uber",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 50 food",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 150 food",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought cab for 1000",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "spent 50 on Groceries",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 1000 rupees for cab",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 100 for food",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I spent 50 on uber",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 300 rupees for food",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 1500 rupees for food",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I spent 100 on groceries",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 2000 for milk",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "change amount to 100",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "change amount to 500",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "change amount to 150",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "change amount to 2000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "change amount to 200",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "change amount to 800",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "it was 1000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "it was 150",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "it was 50",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "it was 300",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "it was 200",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "it should be 50",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "it should be 2000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "update amount to 1500",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "I entered wrong amount it is 2000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "I entered wrong amount it is 300",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "I entered wrong amount it is 800",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "I entered wrong amount it is 1500",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "make it 2000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "make it 500",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "make it 50",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "make it 150",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "actually it was Bills",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Savings",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "it was Groceries",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "change category to Bills",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "it was Medicine",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Bills",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "wrong category use Savings",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Food",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "set it as Medicine",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Bills instead",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "change category to Groceries",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "wrong category use Salary",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "change it to Food",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "set it as Bills",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "set it as Groceries",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "put this under Bills",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "it was 1000 and Medicine",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it should be 50 under Savings",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "replace previous transaction with 50 and Food",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "replace previous transaction with 2000 and Savings",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "replace previous transaction with 1500",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "replace previous transaction with 500",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "replace previous transaction with 100",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it was 2000 and Food",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "set it to 500 for uber under Groceries",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it was 100 and Transport",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it was 1000 and Transport",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it was 300 and Savings",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "wait I meant 2000 for milk",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "wait I meant 50 for milk",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "replace previous transaction with 1500 and Transport",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I spent 800 on medicine no actually 500",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I spent 800 on medicine no actually 800",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I spent 800 on rent no actually 1000",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I spent 800 on rent no actually 800",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it should be 1500 under Salary",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "set it to 1000 for food under Food",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "set it to 800 for food under Food",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "remove previous expense",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "delete recent transaction",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "erase my last entry",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "delete the previous payment",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "ignore that entry",
+   "label": "CANCEL"
+  },
+  {
+   "text": "do not save this expense",
+   "label": "CANCEL"
+  },
+  {
+   "text": "cancel that",
+   "label": "CANCEL"
+  },
+  {
+   "text": "stop saving this",
+   "label": "CANCEL"
+  },
+  {
+   "text": "forget this transaction",
+   "label": "CANCEL"
+  }
+ ]
+}

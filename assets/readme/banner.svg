@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="FinTalk: talk to your money">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17143a"/><stop offset=".6" stop-color="#2b2170"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<linearGradient id="wave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
+</defs>
+<style>
+.b{transform-box:fill-box;transform-origin:center;animation:p 1.6s ease-in-out infinite}
+@keyframes p{0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}}
+</style>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+<rect x="64" y="62" width="68" height="68" rx="18" fill="#ffffff"/>
+<text x="98" y="111" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif" font-size="42" font-weight="700" fill="#17143a">&#8377;</text>
+<text x="152" y="118" font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif" font-size="68" font-weight="800" fill="#ffffff">FinTalk</text>
+<text x="66" y="185" font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif" font-size="32" font-weight="600" fill="#e0e7ff">Talk to your money. It writes it down.</text>
+<text x="66" y="228" font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif" font-size="20" fill="#a5b4fc">Voice and text expense tracking that runs on your own computer</text>
+<rect class="b" x="838" y="138.0" width="11" height="24" rx="5.5" fill="url(#wave)" style="animation-delay:-0.00s"/><rect class="b" x="862" y="127.0" width="11" height="46" rx="5.5" fill="url(#wave)" style="animation-delay:-0.17s"/><rect class="b" x="886" y="114.0" width="11" height="72" rx="5.5" fill="url(#wave)" style="animation-delay:-0.34s"/><rect class="b" x="910" y="130.0" width="11" height="40" rx="5.5" fill="url(#wave)" style="animation-delay:-0.51s"/><rect class="b" x="934" y="102.0" width="11" height="96" rx="5.5" fill="url(#wave)" style="animation-delay:-0.68s"/><rect class="b" x="958" y="90.0" width="11" height="120" rx="5.5" fill="url(#wave)" style="animation-delay:-0.85s"/><rect class="b" x="982" y="118.0" width="11" height="64" rx="5.5" fill="url(#wave)" style="animation-delay:-1.02s"/><rect class="b" x="1006" y="98.0" width="11" height="104" rx="5.5" fill="url(#wave)" style="animation-delay:-1.19s"/><rect class="b" x="1030" y="124.0" width="11" height="52" rx="5.5" fill="url(#wave)" style="animation-delay:-1.36s"/><rect class="b" x="1054" y="109.0" width="11" height="82" rx="5.5" fill="url(#wave)" style="animation-delay:-1.53s"/><rect class="b" x="1078" y="133.0" width="11" height="34" rx="5.5" fill="url(#wave)" style="animation-delay:-1.70s"/><rect class="b" x="1102" y="121.0" width="11" height="58" rx="5.5" fill="url(#wave)" style="animation-delay:-1.87s"/><rect class="b" x="1126" y="137.0" width="11" height="26" rx="5.5" fill="url(#wave)" style="animation-delay:-2.04s"/>
+</svg>

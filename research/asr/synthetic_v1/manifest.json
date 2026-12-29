@@ -1,0 +1,2440 @@
+[
+ {
+  "id": "en_us_voice-dev-001",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I spent 200 on groceries today.",
+  "speak": "I spent two hundred on groceries today.",
+  "source_id": "dev-001",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-001",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I spent 200 on groceries today.",
+  "speak": "I spent two hundred on groceries today.",
+  "source_id": "dev-001",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-002",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I spent 350 on vegetables.",
+  "speak": "I spent three hundred fifty on vegetables.",
+  "source_id": "dev-002",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-002",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent 350 on vegetables.",
+  "speak": "I spent three hundred fifty on vegetables.",
+  "source_id": "dev-002",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-003",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I paid 100 for transport today.",
+  "speak": "I paid one hundred for transport today.",
+  "source_id": "dev-003",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 100,
+   "category": "transport",
+   "description": "transport",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-003",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I paid 100 for transport today.",
+  "speak": "I paid one hundred for transport today.",
+  "source_id": "dev-003",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 100,
+   "category": "transport",
+   "description": "transport",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-004",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I spent 90 on tea.",
+  "speak": "I spent ninety on tea.",
+  "source_id": "dev-004",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 90,
+   "category": "food",
+   "description": "tea",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-004",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent 90 on tea.",
+  "speak": "I spent ninety on tea.",
+  "source_id": "dev-004",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 90,
+   "category": "food",
+   "description": "tea",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-005",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I paid 450 for medicines yesterday.",
+  "speak": "I paid four hundred fifty for medicines yesterday.",
+  "source_id": "dev-005",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 450,
+   "category": "other",
+   "description": "medicines",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-005",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I paid 450 for medicines yesterday.",
+  "speak": "I paid four hundred fifty for medicines yesterday.",
+  "source_id": "dev-005",
+  "tag": "clean",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 450,
+   "category": "other",
+   "description": "medicines",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-006",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I just bought groceries for 200.",
+  "speak": "I just bought groceries for two hundred.",
+  "source_id": "dev-006",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-006",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I just bought groceries for 200.",
+  "speak": "I just bought groceries for two hundred.",
+  "source_id": "dev-006",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-007",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "Spent 200 on groceries today.",
+  "speak": "Spent two hundred on groceries today.",
+  "source_id": "dev-007",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-007",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Spent 200 on groceries today.",
+  "speak": "Spent two hundred on groceries today.",
+  "source_id": "dev-007",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-008",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "Today's grocery expense was 200.",
+  "speak": "Today's grocery expense was two hundred.",
+  "source_id": "dev-008",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "grocery",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-008",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "Today's grocery expense was 200.",
+  "speak": "Today's grocery expense was two hundred.",
+  "source_id": "dev-008",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "grocery",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-009",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I paid 200 for groceries.",
+  "speak": "I paid two hundred for groceries.",
+  "source_id": "dev-009",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-009",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I paid 200 for groceries.",
+  "speak": "I paid two hundred for groceries.",
+  "source_id": "dev-009",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-010",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I grabbed lunch for 250 today.",
+  "speak": "I grabbed lunch for two hundred fifty today.",
+  "source_id": "dev-010",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "food",
+   "description": "lunch",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-010",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I grabbed lunch for 250 today.",
+  "speak": "I grabbed lunch for two hundred fifty today.",
+  "source_id": "dev-010",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "food",
+   "description": "lunch",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-011",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "Just picked up some milk, it was 60.",
+  "speak": "Just picked up some milk, it was sixty.",
+  "source_id": "dev-011",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 60,
+   "category": "groceries",
+   "description": "milk",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-011",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Just picked up some milk, it was 60.",
+  "speak": "Just picked up some milk, it was sixty.",
+  "source_id": "dev-011",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 60,
+   "category": "groceries",
+   "description": "milk",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-012",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "Auto fare came to 80.",
+  "speak": "Auto fare came to eighty.",
+  "source_id": "dev-012",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 80,
+   "category": "transport",
+   "description": "auto fare",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-012",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "Auto fare came to 80.",
+  "speak": "Auto fare came to eighty.",
+  "source_id": "dev-012",
+  "tag": "paraphrase",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 80,
+   "category": "transport",
+   "description": "auto fare",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-013",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I spent two hundred rupees on groceries.",
+  "speak": "I spent two hundred rupees on groceries.",
+  "source_id": "dev-013",
+  "tag": "spelled_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-013",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I spent two hundred rupees on groceries.",
+  "speak": "I spent two hundred rupees on groceries.",
+  "source_id": "dev-013",
+  "tag": "spelled_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-014",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I paid three hundred and fifty for vegetables yesterday.",
+  "speak": "I paid three hundred and fifty for vegetables yesterday.",
+  "source_id": "dev-014",
+  "tag": "spelled_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-014",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I paid three hundred and fifty for vegetables yesterday.",
+  "speak": "I paid three hundred and fifty for vegetables yesterday.",
+  "source_id": "dev-014",
+  "tag": "spelled_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-015",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I paid one thousand two hundred rupees for the electricity bill.",
+  "speak": "I paid one thousand two hundred rupees for the electricity bill.",
+  "source_id": "dev-015",
+  "tag": "spelled_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 1200,
+   "category": "utilities",
+   "description": "electricity bill",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-015",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I paid one thousand two hundred rupees for the electricity bill.",
+  "speak": "I paid one thousand two hundred rupees for the electricity bill.",
+  "source_id": "dev-015",
+  "tag": "spelled_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 1200,
+   "category": "utilities",
+   "description": "electricity bill",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-019",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I paid 150 rupees for the metro.",
+  "speak": "I paid one hundred fifty rupees for the metro.",
+  "source_id": "dev-019",
+  "tag": "amount_format",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 150,
+   "category": "transport",
+   "description": "metro",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-019",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I paid 150 rupees for the metro.",
+  "speak": "I paid one hundred fifty rupees for the metro.",
+  "source_id": "dev-019",
+  "tag": "amount_format",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 150,
+   "category": "transport",
+   "description": "metro",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-020",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I spent on groceries today.",
+  "speak": "I spent on groceries today.",
+  "source_id": "dev-020",
+  "tag": "incomplete_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-020",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I spent on groceries today.",
+  "speak": "I spent on groceries today.",
+  "source_id": "dev-020",
+  "tag": "incomplete_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-021",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I paid for transport yesterday.",
+  "speak": "I paid for transport yesterday.",
+  "source_id": "dev-021",
+  "tag": "incomplete_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "transport",
+   "description": "transport",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-021",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I paid for transport yesterday.",
+  "speak": "I paid for transport yesterday.",
+  "source_id": "dev-021",
+  "tag": "incomplete_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "transport",
+   "description": "transport",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-022",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "Log my grocery expense.",
+  "speak": "Log my grocery expense.",
+  "source_id": "dev-022",
+  "tag": "incomplete_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "groceries",
+   "description": "grocery",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-022",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Log my grocery expense.",
+  "speak": "Log my grocery expense.",
+  "source_id": "dev-022",
+  "tag": "incomplete_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "groceries",
+   "description": "grocery",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-023",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I spent 200 today.",
+  "speak": "I spent two hundred today.",
+  "source_id": "dev-023",
+  "tag": "incomplete_category",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": null,
+   "description": null,
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-023",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent 200 today.",
+  "speak": "I spent two hundred today.",
+  "source_id": "dev-023",
+  "tag": "incomplete_category",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": null,
+   "description": null,
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-024",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I paid 500.",
+  "speak": "I paid five hundred.",
+  "source_id": "dev-024",
+  "tag": "incomplete_category",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 500,
+   "category": null,
+   "description": null,
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-024",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I paid 500.",
+  "speak": "I paid five hundred.",
+  "source_id": "dev-024",
+  "tag": "incomplete_category",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 500,
+   "category": null,
+   "description": null,
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-025",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "Log a 300 rupee expense.",
+  "speak": "Log a three hundred rupee expense.",
+  "source_id": "dev-025",
+  "tag": "incomplete_category",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 300,
+   "category": null,
+   "description": null,
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-025",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "Log a 300 rupee expense.",
+  "speak": "Log a three hundred rupee expense.",
+  "source_id": "dev-025",
+  "tag": "incomplete_category",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 300,
+   "category": null,
+   "description": null,
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-026",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I spent a little on groceries today.",
+  "speak": "I spent a little on groceries today.",
+  "source_id": "dev-026",
+  "tag": "ambiguous_quantity",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-026",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I spent a little on groceries today.",
+  "speak": "I spent a little on groceries today.",
+  "source_id": "dev-026",
+  "tag": "ambiguous_quantity",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-027",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I spent some money on food.",
+  "speak": "I spent some money on food.",
+  "source_id": "dev-027",
+  "tag": "ambiguous_quantity",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "food",
+   "description": "food",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-027",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent some money on food.",
+  "speak": "I spent some money on food.",
+  "source_id": "dev-027",
+  "tag": "ambiguous_quantity",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "food",
+   "description": "food",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-028",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I paid a few hundred for the auto.",
+  "speak": "I paid a few hundred for the auto.",
+  "source_id": "dev-028",
+  "tag": "ambiguous_quantity",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "transport",
+   "description": "auto",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-028",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I paid a few hundred for the auto.",
+  "speak": "I paid a few hundred for the auto.",
+  "source_id": "dev-028",
+  "tag": "ambiguous_quantity",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "transport",
+   "description": "auto",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-029",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "Last Monday I spent 150 on coffee.",
+  "speak": "Last Monday I spent one hundred fifty on coffee.",
+  "source_id": "dev-029",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 150,
+   "category": "food",
+   "description": "coffee",
+   "date": "last Monday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-029",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "Last Monday I spent 150 on coffee.",
+  "speak": "Last Monday I spent one hundred fifty on coffee.",
+  "source_id": "dev-029",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 150,
+   "category": "food",
+   "description": "coffee",
+   "date": "last Monday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-030",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "On June 5th I paid 400 for an auto.",
+  "speak": "On June fiveth I paid four hundred for an auto.",
+  "source_id": "dev-030",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 400,
+   "category": "transport",
+   "description": "auto",
+   "date": "June 5",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-030",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "On June 5th I paid 400 for an auto.",
+  "speak": "On June fiveth I paid four hundred for an auto.",
+  "source_id": "dev-030",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 400,
+   "category": "transport",
+   "description": "auto",
+   "date": "June 5",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-031",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I spent 800 on groceries the day before yesterday.",
+  "speak": "I spent eight hundred on groceries the day before yesterday.",
+  "source_id": "dev-031",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 800,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "day before yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-031",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent 800 on groceries the day before yesterday.",
+  "speak": "I spent eight hundred on groceries the day before yesterday.",
+  "source_id": "dev-031",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 800,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "day before yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-032",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "Last week I paid 600 for a haircut.",
+  "speak": "Last week I paid six hundred for a haircut.",
+  "source_id": "dev-032",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 600,
+   "category": "other",
+   "description": "haircut",
+   "date": "last week",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-032",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Last week I paid 600 for a haircut.",
+  "speak": "Last week I paid six hundred for a haircut.",
+  "source_id": "dev-032",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 600,
+   "category": "other",
+   "description": "haircut",
+   "date": "last week",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-033",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I spent 250 on lunch this afternoon.",
+  "speak": "I spent two hundred fifty on lunch this afternoon.",
+  "source_id": "dev-033",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "food",
+   "description": "lunch",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-033",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent 250 on lunch this afternoon.",
+  "speak": "I spent two hundred fifty on lunch this afternoon.",
+  "source_id": "dev-033",
+  "tag": "date_variant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "food",
+   "description": "lunch",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-034",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "Yesterday I spent 500 at Big Bazaar.",
+  "speak": "Yesterday I spent five hundred at Big Bazaar.",
+  "source_id": "dev-034",
+  "tag": "merchant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 500,
+   "category": null,
+   "description": null,
+   "date": "yesterday",
+   "merchant": "Big Bazaar"
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-034",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Yesterday I spent 500 at Big Bazaar.",
+  "speak": "Yesterday I spent five hundred at Big Bazaar.",
+  "source_id": "dev-034",
+  "tag": "merchant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 500,
+   "category": null,
+   "description": null,
+   "date": "yesterday",
+   "merchant": "Big Bazaar"
+  }
+ },
+ {
+  "id": "en_us_voice-dev-035",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I spent 250 on vegetables at Reliance yesterday.",
+  "speak": "I spent two hundred fifty on vegetables at Reliance yesterday.",
+  "source_id": "dev-035",
+  "tag": "merchant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "yesterday",
+   "merchant": "Reliance"
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-035",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent 250 on vegetables at Reliance yesterday.",
+  "speak": "I spent two hundred fifty on vegetables at Reliance yesterday.",
+  "source_id": "dev-035",
+  "tag": "merchant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "yesterday",
+   "merchant": "Reliance"
+  }
+ },
+ {
+  "id": "en_us_voice-dev-036",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I ordered dinner from Swiggy for 380.",
+  "speak": "I ordered dinner from Swiggy for three hundred eighty.",
+  "source_id": "dev-036",
+  "tag": "merchant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 380,
+   "category": "food",
+   "description": "dinner",
+   "date": "today",
+   "merchant": "Swiggy"
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-036",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I ordered dinner from Swiggy for 380.",
+  "speak": "I ordered dinner from Swiggy for three hundred eighty.",
+  "source_id": "dev-036",
+  "tag": "merchant",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 380,
+   "category": "food",
+   "description": "dinner",
+   "date": "today",
+   "merchant": "Swiggy"
+  }
+ },
+ {
+  "id": "en_us_voice-dev-037",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I earned 30000 in June.",
+  "speak": "I earned thirty thousand in June.",
+  "source_id": "dev-037",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 30000,
+   "category": null,
+   "description": null,
+   "date": "June",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-037",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I earned 30000 in June.",
+  "speak": "I earned thirty thousand in June.",
+  "source_id": "dev-037",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 30000,
+   "category": null,
+   "description": null,
+   "date": "June",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-038",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "My salary of 40000 came in today.",
+  "speak": "My salary of forty thousand came in today.",
+  "source_id": "dev-038",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 40000,
+   "category": "salary",
+   "description": "salary",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-038",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "My salary of 40000 came in today.",
+  "speak": "My salary of forty thousand came in today.",
+  "source_id": "dev-038",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 40000,
+   "category": "salary",
+   "description": "salary",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-039",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I got paid 2000 for freelance work yesterday.",
+  "speak": "I got paid two thousand for freelance work yesterday.",
+  "source_id": "dev-039",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 2000,
+   "category": "salary",
+   "description": "freelance work",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-039",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I got paid 2000 for freelance work yesterday.",
+  "speak": "I got paid two thousand for freelance work yesterday.",
+  "source_id": "dev-039",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 2000,
+   "category": "salary",
+   "description": "freelance work",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-040",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "Received 5000 as a refund yesterday.",
+  "speak": "Received five thousand as a refund yesterday.",
+  "source_id": "dev-040",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 5000,
+   "category": null,
+   "description": "refund",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-040",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Received 5000 as a refund yesterday.",
+  "speak": "Received five thousand as a refund yesterday.",
+  "source_id": "dev-040",
+  "tag": "income",
+  "expected": {
+   "is_transaction": true,
+   "type": "income",
+   "amount": 5000,
+   "category": null,
+   "description": "refund",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-041",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I went to the market today and spent 300 on groceries.",
+  "speak": "I went to the market today and spent three hundred on groceries.",
+  "source_id": "dev-041",
+  "tag": "narrative_with_transaction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 300,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-041",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I went to the market today and spent 300 on groceries.",
+  "speak": "I went to the market today and spent three hundred on groceries.",
+  "source_id": "dev-041",
+  "tag": "narrative_with_transaction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 300,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-042",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "It was so crowded at the station, and I paid 120 for the cab.",
+  "speak": "It was so crowded at the station, and I paid one hundred twenty for the cab.",
+  "source_id": "dev-042",
+  "tag": "narrative_with_transaction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 120,
+   "category": "transport",
+   "description": "cab",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-042",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "It was so crowded at the station, and I paid 120 for the cab.",
+  "speak": "It was so crowded at the station, and I paid one hundred twenty for the cab.",
+  "source_id": "dev-042",
+  "tag": "narrative_with_transaction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 120,
+   "category": "transport",
+   "description": "cab",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-043",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "um i spent 200 on uh groceries yesterday",
+  "speak": "um i spent two hundred on uh groceries yesterday",
+  "source_id": "dev-043",
+  "tag": "asr_style",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-043",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "um i spent 200 on uh groceries yesterday",
+  "speak": "um i spent two hundred on uh groceries yesterday",
+  "source_id": "dev-043",
+  "tag": "asr_style",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-044",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "i paid 350 for the cab today",
+  "speak": "i paid three hundred fifty for the cab today",
+  "source_id": "dev-044",
+  "tag": "asr_style",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "transport",
+   "description": "cab",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-044",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "i paid 350 for the cab today",
+  "speak": "i paid three hundred fifty for the cab today",
+  "source_id": "dev-044",
+  "tag": "asr_style",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "transport",
+   "description": "cab",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-045",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "so yeah i bought vegetables for two hundred rupees",
+  "speak": "so yeah i bought vegetables for two hundred rupees",
+  "source_id": "dev-045",
+  "tag": "asr_style",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-045",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "so yeah i bought vegetables for two hundred rupees",
+  "speak": "so yeah i bought vegetables for two hundred rupees",
+  "source_id": "dev-045",
+  "tag": "asr_style",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 200,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-046",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "How much did I spend on transportation last month?",
+  "speak": "How much did I spend on transportation last month?",
+  "source_id": "dev-046",
+  "tag": "query",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-046",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "How much did I spend on transportation last month?",
+  "speak": "How much did I spend on transportation last month?",
+  "source_id": "dev-046",
+  "tag": "query",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-047",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "What did I spend the most money on?",
+  "speak": "What did I spend the most money on?",
+  "source_id": "dev-047",
+  "tag": "query",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-047",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "What did I spend the most money on?",
+  "speak": "What did I spend the most money on?",
+  "source_id": "dev-047",
+  "tag": "query",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-048",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "Show me my spending this week.",
+  "speak": "Show me my spending this week.",
+  "source_id": "dev-048",
+  "tag": "query",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-048",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Show me my spending this week.",
+  "speak": "Show me my spending this week.",
+  "source_id": "dev-048",
+  "tag": "query",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-049",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "Change yesterday's grocery expense from 200 to 250.",
+  "speak": "Change yesterday's grocery expense from two hundred to two hundred fifty.",
+  "source_id": "dev-049",
+  "tag": "edit_delete",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-049",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "Change yesterday's grocery expense from 200 to 250.",
+  "speak": "Change yesterday's grocery expense from two hundred to two hundred fifty.",
+  "source_id": "dev-049",
+  "tag": "edit_delete",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-050",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "Delete my 500 grocery expense from yesterday.",
+  "speak": "Delete my five hundred grocery expense from yesterday.",
+  "source_id": "dev-050",
+  "tag": "edit_delete",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-050",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Delete my 500 grocery expense from yesterday.",
+  "speak": "Delete my five hundred grocery expense from yesterday.",
+  "source_id": "dev-050",
+  "tag": "edit_delete",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-051",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "Update the transport expense to 150.",
+  "speak": "Update the transport expense to one hundred fifty.",
+  "source_id": "dev-051",
+  "tag": "edit_delete",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-051",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "Update the transport expense to 150.",
+  "speak": "Update the transport expense to one hundred fifty.",
+  "source_id": "dev-051",
+  "tag": "edit_delete",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-052",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I went to the market today.",
+  "speak": "I went to the market today.",
+  "source_id": "dev-052",
+  "tag": "narrative_filler",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-052",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I went to the market today.",
+  "speak": "I went to the market today.",
+  "source_id": "dev-052",
+  "tag": "narrative_filler",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-053",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I usually spend a lot on transport.",
+  "speak": "I usually spend a lot on transport.",
+  "source_id": "dev-053",
+  "tag": "narrative_filler",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-053",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I usually spend a lot on transport.",
+  "speak": "I usually spend a lot on transport.",
+  "source_id": "dev-053",
+  "tag": "narrative_filler",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-054",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "Groceries have gotten so expensive these days.",
+  "speak": "Groceries have gotten so expensive these days.",
+  "source_id": "dev-054",
+  "tag": "narrative_filler",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-054",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Groceries have gotten so expensive these days.",
+  "speak": "Groceries have gotten so expensive these days.",
+  "source_id": "dev-054",
+  "tag": "narrative_filler",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-055",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I will spend 500 on groceries tomorrow.",
+  "speak": "I will spend five hundred on groceries tomorrow.",
+  "source_id": "dev-055",
+  "tag": "non_event",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-055",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I will spend 500 on groceries tomorrow.",
+  "speak": "I will spend five hundred on groceries tomorrow.",
+  "source_id": "dev-055",
+  "tag": "non_event",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-056",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I want to spend less on food next month.",
+  "speak": "I want to spend less on food next month.",
+  "source_id": "dev-056",
+  "tag": "non_event",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-056",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I want to spend less on food next month.",
+  "speak": "I want to spend less on food next month.",
+  "source_id": "dev-056",
+  "tag": "non_event",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-057",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "Should I spend 200 on coffee?",
+  "speak": "Should I spend two hundred on coffee?",
+  "source_id": "dev-057",
+  "tag": "non_event",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-057",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "Should I spend 200 on coffee?",
+  "speak": "Should I spend two hundred on coffee?",
+  "source_id": "dev-057",
+  "tag": "non_event",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-058",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I walked 5000 steps today.",
+  "speak": "I walked five thousand steps today.",
+  "source_id": "dev-058",
+  "tag": "number_not_amount",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-058",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I walked 5000 steps today.",
+  "speak": "I walked five thousand steps today.",
+  "source_id": "dev-058",
+  "tag": "number_not_amount",
+  "expected": {
+   "is_transaction": false
+  }
+ },
+ {
+  "id": "en_us_voice-dev-059",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "I bought 3 shirts today.",
+  "speak": "I bought three shirts today.",
+  "source_id": "dev-059",
+  "tag": "number_not_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "shopping",
+   "description": "shirts",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-059",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I bought 3 shirts today.",
+  "speak": "I bought three shirts today.",
+  "source_id": "dev-059",
+  "tag": "number_not_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": null,
+   "category": "shopping",
+   "description": "shirts",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-060",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "I bought 3 shirts for 1500 yesterday.",
+  "speak": "I bought three shirts for one thousand five hundred yesterday.",
+  "source_id": "dev-060",
+  "tag": "number_not_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 1500,
+   "category": "shopping",
+   "description": "shirts",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-060",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "I bought 3 shirts for 1500 yesterday.",
+  "speak": "I bought three shirts for one thousand five hundred yesterday.",
+  "source_id": "dev-060",
+  "tag": "number_not_amount",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 1500,
+   "category": "shopping",
+   "description": "shirts",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-061",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "I spent 300 on groceries, no wait, 350.",
+  "speak": "I spent three hundred on groceries, no wait, three hundred fifty.",
+  "source_id": "dev-061",
+  "tag": "self_correction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-061",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "I spent 300 on groceries, no wait, 350.",
+  "speak": "I spent three hundred on groceries, no wait, three hundred fifty.",
+  "source_id": "dev-061",
+  "tag": "self_correction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 350,
+   "category": "groceries",
+   "description": "groceries",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-062",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "Paid 80 for the auto yesterday, oh actually make that 100.",
+  "speak": "Paid eighty for the auto yesterday, oh actually make that one hundred.",
+  "source_id": "dev-062",
+  "tag": "self_correction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 100,
+   "category": "transport",
+   "description": "auto",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-062",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Paid 80 for the auto yesterday, oh actually make that 100.",
+  "speak": "Paid eighty for the auto yesterday, oh actually make that one hundred.",
+  "source_id": "dev-062",
+  "tag": "self_correction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 100,
+   "category": "transport",
+   "description": "auto",
+   "date": "yesterday",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-063",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "It wasn't 400 for the vegetables, it was 250.",
+  "speak": "It wasn't four hundred for the vegetables, it was two hundred fifty.",
+  "source_id": "dev-063",
+  "tag": "self_correction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-063",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "It wasn't 400 for the vegetables, it was 250.",
+  "speak": "It wasn't four hundred for the vegetables, it was two hundred fifty.",
+  "source_id": "dev-063",
+  "tag": "self_correction",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 250,
+   "category": "groceries",
+   "description": "vegetables",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-064",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "David",
+  "text": "The group dinner was 2400 in total and I paid my share of 600.",
+  "speak": "The group dinner was two thousand four hundred in total and I paid my share of six hundred.",
+  "source_id": "dev-064",
+  "tag": "split_bill",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 600,
+   "category": "food",
+   "description": "group dinner",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-064",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "The group dinner was 2400 in total and I paid my share of 600.",
+  "speak": "The group dinner was two thousand four hundred in total and I paid my share of six hundred.",
+  "source_id": "dev-064",
+  "tag": "split_bill",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 600,
+   "category": "food",
+   "description": "group dinner",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-065",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Zira",
+  "text": "We split the cab fare and my half was 90.",
+  "speak": "We split the cab fare and my half was ninety.",
+  "source_id": "dev-065",
+  "tag": "split_bill",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 90,
+   "category": "transport",
+   "description": "cab fare",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-065",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Kalpana",
+  "text": "We split the cab fare and my half was 90.",
+  "speak": "We split the cab fare and my half was ninety.",
+  "source_id": "dev-065",
+  "tag": "split_bill",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 90,
+   "category": "transport",
+   "description": "cab fare",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_us_voice-dev-066",
+  "condition": "en_us_voice",
+  "lang": "en",
+  "voice": "Mark",
+  "text": "Lunch came to 900 for four of us, but my part was 225.",
+  "speak": "Lunch came to nine hundred for four of us, but my part was two hundred twenty five.",
+  "source_id": "dev-066",
+  "tag": "split_bill",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 225,
+   "category": "food",
+   "description": "lunch",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "en_hi_voice-dev-066",
+  "condition": "en_hi_voice",
+  "lang": "en",
+  "voice": "Hemant",
+  "text": "Lunch came to 900 for four of us, but my part was 225.",
+  "speak": "Lunch came to nine hundred for four of us, but my part was two hundred twenty five.",
+  "source_id": "dev-066",
+  "tag": "split_bill",
+  "expected": {
+   "is_transaction": true,
+   "type": "expense",
+   "amount": 225,
+   "category": "food",
+   "description": "lunch",
+   "date": "today",
+   "merchant": null
+  }
+ },
+ {
+  "id": "hi_hi_voice-01",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "मैंने आज सब्ज़ी पर दो सौ रुपये खर्च किए।",
+  "source_id": "hi-01",
+  "tag": "expense",
+  "amount": 200
+ },
+ {
+  "id": "hi_hi_voice-02",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "कल मैंने ऑटो के लिए अस्सी रुपये दिए।",
+  "source_id": "hi-02",
+  "tag": "expense",
+  "amount": 80
+ },
+ {
+  "id": "hi_hi_voice-03",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "बिजली का बिल एक हज़ार तीन सौ पचास रुपये आया।",
+  "source_id": "hi-03",
+  "tag": "expense",
+  "amount": 1350
+ },
+ {
+  "id": "hi_hi_voice-04",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "मुझे आज पाँच हज़ार रुपये वेतन मिला।",
+  "source_id": "hi-04",
+  "tag": "income",
+  "amount": 5000
+ },
+ {
+  "id": "hi_hi_voice-05",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "दूध के लिए साठ रुपये दिए।",
+  "source_id": "hi-05",
+  "tag": "expense",
+  "amount": 60
+ },
+ {
+  "id": "hi_hi_voice-06",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "मैंने दवाइयों पर चार सौ पचास रुपये खर्च किए।",
+  "source_id": "hi-06",
+  "tag": "expense",
+  "amount": 450
+ },
+ {
+  "id": "hi_hi_voice-07",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "पिछले हफ़्ते मैंने किराए के आठ हज़ार रुपये दिए।",
+  "source_id": "hi-07",
+  "tag": "expense",
+  "amount": 8000
+ },
+ {
+  "id": "hi_hi_voice-08",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "आज दोपहर के खाने पर एक सौ बीस रुपये लगे।",
+  "source_id": "hi-08",
+  "tag": "expense",
+  "amount": 120
+ },
+ {
+  "id": "hi_hi_voice-09",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "मोबाइल रिचार्ज के लिए दो सौ निन्यानवे रुपये दिए।",
+  "source_id": "hi-09",
+  "tag": "expense",
+  "amount": 299
+ },
+ {
+  "id": "hi_hi_voice-10",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "मैंने कपड़ों पर पंद्रह सौ रुपये खर्च किए।",
+  "source_id": "hi-10",
+  "tag": "expense",
+  "amount": 1500
+ },
+ {
+  "id": "hi_hi_voice-11",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "आज मैंने कितना खर्च किया?",
+  "source_id": "hi-11",
+  "tag": "query",
+  "amount": null
+ },
+ {
+  "id": "hi_hi_voice-12",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "पिछले महीने राशन पर कितना खर्च हुआ?",
+  "source_id": "hi-12",
+  "tag": "query",
+  "amount": null
+ },
+ {
+  "id": "hi_hi_voice-13",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "पिछला खर्च हटा दो।",
+  "source_id": "hi-13",
+  "tag": "delete",
+  "amount": null
+ },
+ {
+  "id": "hi_hi_voice-14",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "नहीं, वह ढाई सौ रुपये था।",
+  "source_id": "hi-14",
+  "tag": "correction",
+  "amount": 250
+ },
+ {
+  "id": "hi_hi_voice-15",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "चाय और समोसे के पच्चीस रुपये दिए।",
+  "source_id": "hi-15",
+  "tag": "expense",
+  "amount": 25
+ },
+ {
+  "id": "hi_hi_voice-16",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "पेट्रोल भरवाया, पाँच सौ रुपये का।",
+  "source_id": "hi-16",
+  "tag": "expense",
+  "amount": 500
+ },
+ {
+  "id": "hi_hi_voice-17",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "मुझे दोस्त से दो हज़ार रुपये वापस मिले।",
+  "source_id": "hi-17",
+  "tag": "income",
+  "amount": 2000
+ },
+ {
+  "id": "hi_hi_voice-18",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "मैंने कल फ़िल्म के टिकट पर तीन सौ रुपये खर्च किए।",
+  "source_id": "hi-18",
+  "tag": "expense",
+  "amount": 300
+ },
+ {
+  "id": "hi_hi_voice-19",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Kalpana",
+  "text": "सब्ज़ी वाले को पैंतालीस रुपये दिए।",
+  "source_id": "hi-19",
+  "tag": "expense",
+  "amount": 45
+ },
+ {
+  "id": "hi_hi_voice-20",
+  "condition": "hi_hi_voice",
+  "lang": "hi",
+  "voice": "Hemant",
+  "text": "इस महीने मेरा कुल खर्च कितना है?",
+  "source_id": "hi-20",
+  "tag": "query",
+  "amount": null
+ }
+]

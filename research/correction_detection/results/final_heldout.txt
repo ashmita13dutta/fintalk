@@ -1,0 +1,92 @@
+development half 90 rows, held-out half 102 rows (no template in both)
+
+== deterministic rules (fintalk.understand): accuracy 0.892 (91/102), macro-F1 0.872; saved as a new entry by mistake 4, wrong delete 0
+    effect view (new / edit / delete / cancel): accuracy 0.922 (94/102), macro-F1 0.868
+    NORMAL_TRANSACTION   precision 0.89  recall 1.00  F1 0.94  (n=33)
+    AMOUNT_CORRECTION    precision 0.88  recall 1.00  F1 0.94  (n=22)
+    CATEGORY_CORRECTION  precision 1.00  recall 0.94  F1 0.97  (n=16)
+    REPLACE_TRANSACTION  precision 1.00  recall 0.68  F1 0.81  (n=22)
+    DELETE_LAST          precision 1.00  recall 1.00  F1 1.00  (n=4)
+    CANCEL               precision 1.00  recall 0.40  F1 0.57  (n=5)
+    confusion (rows gold, columns predicted): NORMAL AMOUNT CATEGO REPLAC DELETE CANCEL NONE
+    NORMAL_TRANSACTION     33      0      0      0      0      0      0
+    AMOUNT_CORRECTION       0     22      0      0      0      0      0
+    CATEGORY_CORRECTIO      0      0     15      0      0      0      1
+    REPLACE_TRANSACTIO      4      3      0     15      0      0      0
+    DELETE_LAST             0      0      0      0      4      0      0
+    CANCEL                  0      0      0      0      0      2      3
+    latency 89.343 ms per utterance; no model file
+
+== TF-IDF + logistic regression (fitted on the development half): accuracy 0.755 (77/102), macro-F1 0.605; saved as a new entry by mistake 3, wrong delete 0
+    effect view (new / edit / delete / cancel): accuracy 0.912 (93/102), macro-F1 0.614
+    NORMAL_TRANSACTION   precision 0.91  recall 0.97  F1 0.94  (n=33)
+    AMOUNT_CORRECTION    precision 0.92  recall 0.50  F1 0.65  (n=22)
+    CATEGORY_CORRECTION  precision 1.00  recall 0.69  F1 0.81  (n=16)
+    REPLACE_TRANSACTION  precision 0.50  recall 0.95  F1 0.66  (n=22)
+    DELETE_LAST          precision 0.00  recall 0.00  F1 0.00  (n=4)
+    CANCEL               precision 1.00  recall 0.40  F1 0.57  (n=5)
+    confusion (rows gold, columns predicted): NORMAL AMOUNT CATEGO REPLAC DELETE CANCEL
+    NORMAL_TRANSACTION     32      0      0      1      0      0
+    AMOUNT_CORRECTION       0     11      0     11      0      0
+    CATEGORY_CORRECTIO      0      1     11      4      0      0
+    REPLACE_TRANSACTIO      1      0      0     21      0      0
+    DELETE_LAST             1      0      0      3      0      0
+    CANCEL                  1      0      0      2      0      2
+    latency 23.369 ms per utterance (batched); model 20 KB
+
+== TF-IDF + linear SVM (fitted on the development half): accuracy 0.892 (91/102), macro-F1 0.879; saved as a new entry by mistake 0, wrong delete 0
+    effect view (new / edit / delete / cancel): accuracy 0.971 (99/102), macro-F1 0.928
+    NORMAL_TRANSACTION   precision 1.00  recall 0.97  F1 0.98  (n=33)
+    AMOUNT_CORRECTION    precision 0.94  recall 0.73  F1 0.82  (n=22)
+    CATEGORY_CORRECTION  precision 0.88  recall 0.88  F1 0.88  (n=16)
+    REPLACE_TRANSACTION  precision 0.73  recall 1.00  F1 0.85  (n=22)
+    DELETE_LAST          precision 1.00  recall 1.00  F1 1.00  (n=4)
+    CANCEL               precision 1.00  recall 0.60  F1 0.75  (n=5)
+    confusion (rows gold, columns predicted): NORMAL AMOUNT CATEGO REPLAC DELETE CANCEL
+    NORMAL_TRANSACTION     32      0      0      1      0      0
+    AMOUNT_CORRECTION       0     16      2      4      0      0
+    CATEGORY_CORRECTIO      0      1     14      1      0      0
+    REPLACE_TRANSACTIO      0      0      0     22      0      0
+    DELETE_LAST             0      0      0      0      4      0
+    CANCEL                  0      0      0      2      0      3
+    latency 4.644 ms per utterance (batched); model 20 KB
+
+== TF-IDF + naive Bayes (fitted on the development half): accuracy 0.706 (72/102), macro-F1 0.476; saved as a new entry by mistake 3, wrong delete 0
+    effect view (new / edit / delete / cancel): accuracy 0.892 (91/102), macro-F1 0.468
+    NORMAL_TRANSACTION   precision 0.91  recall 0.97  F1 0.94  (n=33)
+    AMOUNT_CORRECTION    precision 0.91  recall 0.45  F1 0.61  (n=22)
+    CATEGORY_CORRECTION  precision 0.90  recall 0.56  F1 0.69  (n=16)
+    REPLACE_TRANSACTION  precision 0.46  recall 0.95  F1 0.62  (n=22)
+    DELETE_LAST          precision 0.00  recall 0.00  F1 0.00  (n=4)
+    CANCEL               precision 0.00  recall 0.00  F1 0.00  (n=5)
+    confusion (rows gold, columns predicted): NORMAL AMOUNT CATEGO REPLAC DELETE CANCEL
+    NORMAL_TRANSACTION     32      0      0      1      0      0
+    AMOUNT_CORRECTION       0     10      0     12      0      0
+    CATEGORY_CORRECTIO      0      1      9      6      0      0
+    REPLACE_TRANSACTIO      1      0      0     21      0      0
+    DELETE_LAST             1      0      0      3      0      0
+    CANCEL                  1      0      1      3      0      0
+    latency 0.288 ms per utterance (batched); model 32 KB
+
+== TF-IDF + random forest (fitted on the development half): accuracy 0.814 (83/102), macro-F1 0.718; saved as a new entry by mistake 5, wrong delete 0
+    effect view (new / edit / delete / cancel): accuracy 0.902 (92/102), macro-F1 0.730
+    NORMAL_TRANSACTION   precision 0.87  recall 1.00  F1 0.93  (n=33)
+    AMOUNT_CORRECTION    precision 0.89  recall 0.73  F1 0.80  (n=22)
+    CATEGORY_CORRECTION  precision 0.65  recall 0.81  F1 0.72  (n=16)
+    REPLACE_TRANSACTION  precision 0.81  recall 0.77  F1 0.79  (n=22)
+    DELETE_LAST          precision 1.00  recall 0.25  F1 0.40  (n=4)
+    CANCEL               precision 0.75  recall 0.60  F1 0.67  (n=5)
+    confusion (rows gold, columns predicted): NORMAL AMOUNT CATEGO REPLAC DELETE CANCEL
+    NORMAL_TRANSACTION     33      0      0      0      0      0
+    AMOUNT_CORRECTION       0     16      6      0      0      0
+    CATEGORY_CORRECTIO      0      2     13      0      0      1
+    REPLACE_TRANSACTIO      4      0      1     17      0      0
+    DELETE_LAST             1      0      0      2      1      0
+    CANCEL                  0      0      0      2      0      3
+    latency 103.111 ms per utterance (batched); model 1297 KB
+
+leaky protocol for contrast: random stratified 5-fold over all 300 source rows (repeats on both sides)
+    TF-IDF + logistic regression   accuracy 0.967
+    TF-IDF + linear SVM            accuracy 0.983
+    TF-IDF + naive Bayes           accuracy 0.947
+    TF-IDF + random forest         accuracy 0.930

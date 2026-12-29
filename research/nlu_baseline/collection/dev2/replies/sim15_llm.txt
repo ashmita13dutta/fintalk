@@ -1,0 +1,5 @@
+H1: Hey, today my company has return my travel money, two thousand three hundred rupees only. Please note it down.
+H2: SKIP
+H3: Hey, on last Monday bank has put interest in my account, eighty six rupees only. Please write it.
+H4: Hey, today I sold my old mobile on OLX, ah, six thousand five hundred rupees I got. Please add.
+H5: Hey, yesterday I have purchased railway ticket, Mumbai to Pune, one hundred and eighty rupees only. Thank you.

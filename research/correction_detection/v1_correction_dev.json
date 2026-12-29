@@ -1,0 +1,370 @@
+{
+ "meta": {
+  "source": "v1 backend/dataset.json (archived 2026-06-25), template-generated, synthetic",
+  "rows_in_source": 300,
+  "unique_texts": 192,
+  "templates": 134
+ },
+ "items": [
+  {
+   "text": "add expense 1500 cab",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought lunch for 200",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought lunch for 2000",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "spent 100 on Bills",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 150 for rent",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 50 dinner",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 2000 dinner",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 200 rent",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought dinner for 50",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I bought milk for 300",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 300 for groceries",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "spent 150 on Transport",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I spent 50 on lunch",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 150 rupees for medicine",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "spent 50 on Savings",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 800 groceries",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 300 medicine",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "I spent 100 on rent",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 150 rupees for electricity bill",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 50 for medicine",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "record 300 rupees for groceries",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "add expense 2000 electricity bill",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "paid 500 for lunch",
+   "label": "NORMAL_TRANSACTION"
+  },
+  {
+   "text": "set it to 200",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "set it to 800",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "set it to 300",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "change it to 1500",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "correct amount is 2000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "correct amount is 300",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "correct amount is 100",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "correct amount is 150",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "wait amount was 50",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "actually it was 50",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "actually it was 2000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "actually it was 1000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "actually it was 200",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "actually it was 100",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "no the amount should be 2000",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "no the amount should be 500",
+   "label": "AMOUNT_CORRECTION"
+  },
+  {
+   "text": "this belongs to Groceries",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Groceries instead",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "change it to Transport",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "set it as Salary",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "change category to Savings",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Salary instead",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "change it to Salary",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "actually it was Food",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "wrong category use Groceries",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "this belongs to Bills",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Medicine",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "wrong category use Medicine",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "make it Medicine instead",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "actually it was Medicine",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "it should be Groceries",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "change it to Groceries",
+   "label": "CATEGORY_CORRECTION"
+  },
+  {
+   "text": "set it to 1500 for dinner under Food",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I said 50 but it was 2000",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I said 800 but it was 1500",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I said 2000 but it was 1500",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I spent 300 on electricity bill no actually 2000",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "wait I meant 150 for cab",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "set it to 1000 for food under Salary",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "cancel that I spent 200",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "cancel that I spent 500",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "cancel that I spent 1000",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "cancel that I spent 100",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "make it 1500 and Salary",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "make it 150 and Salary",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "set it to 2000 for food under Transport",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "change it to 150 and Transport",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "ignore previous amount make it 800",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "change it to 100 and Food",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I spent 300 on milk no actually 50",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "I spent 500 on milk no actually 800",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it should be 1500 under Medicine",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "make it 50 and Savings",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it was 2000 and Bills",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "it was 1000 and Bills",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "no change that transaction to 100",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "no change that transaction to 150",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "no change that transaction to 1500",
+   "label": "REPLACE_TRANSACTION"
+  },
+  {
+   "text": "clear my last transaction",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "delete my last transaction",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "remove the last expense",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "remove my latest expense",
+   "label": "DELETE_LAST"
+  },
+  {
+   "text": "skip this transaction",
+   "label": "CANCEL"
+  },
+  {
+   "text": "remove this expense",
+   "label": "CANCEL"
+  },
+  {
+   "text": "don't add this",
+   "label": "CANCEL"
+  },
+  {
+   "text": "don't save this",
+   "label": "CANCEL"
+  },
+  {
+   "text": "cancel this transaction",
+   "label": "CANCEL"
+  }
+ ]
+}

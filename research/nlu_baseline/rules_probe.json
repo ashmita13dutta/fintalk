@@ -1,0 +1,656 @@
+{
+ "_meta": {
+  "purpose": "Regression probe for the rule candidates and for any layer put on top of them: fresh sentences written by the developer, each with the fields an extractor must produce (expected null = not a transaction; otherwise only the listed fields are checked).",
+  "written": "2026-10-14 by Claude while repairing rules_v12.py; development material, so it is NOT evidence for any decision, only a regression check. One sentence that was modelled on a scenario card of the blind set test3 was deliberately left out.",
+  "known_gap": "'My share of the bill was 350' is not accepted (no category or merchant, no spend verb): a safe miss, left as is."
+ },
+ "items": [
+  {
+   "utterance": "I paid 450 for a haircut today",
+   "expected": {
+    "amount": 450,
+    "category": "other",
+    "date": "today"
+   }
+  },
+  {
+   "utterance": "Bought two kilos of onions for 80 rupees",
+   "expected": {
+    "amount": 80,
+    "category": "groceries"
+   }
+  },
+  {
+   "utterance": "Spent 1,200 on a taxi to the airport yesterday",
+   "expected": {
+    "amount": 1200,
+    "category": "transport",
+    "date": "yesterday"
+   }
+  },
+  {
+   "utterance": "paid six hundred for the electricity bill",
+   "expected": {
+    "amount": 600,
+    "category": "utilities"
+   }
+  },
+  {
+   "utterance": "I got paid 25000 salary today",
+   "expected": {
+    "amount": 25000,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "my tenant paid me 12000 as rent",
+   "expected": {
+    "amount": 12000,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "Paid Swiggy 340 for dinner last night",
+   "expected": {
+    "amount": 340,
+    "category": "food",
+    "date": "yesterday",
+    "merchant": "Swiggy"
+   }
+  },
+  {
+   "utterance": "I bought a shirt for 1,499 on 3rd Feb",
+   "expected": {
+    "amount": 1499,
+    "category": "shopping",
+    "date": "February 3"
+   }
+  },
+  {
+   "utterance": "on fourteenth March I paid 2,000 for the gym",
+   "expected": {
+    "amount": 2000,
+    "category": "other",
+    "date": "March 14"
+   }
+  },
+  {
+   "utterance": "Paid 750 for the movie on Sept 9",
+   "expected": {
+    "amount": 750,
+    "category": "entertainment",
+    "date": "September 9"
+   }
+  },
+  {
+   "utterance": "recharged my phone for 299 today",
+   "expected": {
+    "amount": 299,
+    "category": "utilities"
+   }
+  },
+  {
+   "utterance": "I spent two and a half thousand on groceries",
+   "expected": {
+    "amount": 2500,
+    "category": "groceries"
+   }
+  },
+  {
+   "utterance": "lunch was 180 rupees",
+   "expected": {
+    "amount": 180,
+    "category": "food"
+   }
+  },
+  {
+   "utterance": "chai and samosa today, 40",
+   "expected": {
+    "amount": 40,
+    "category": "food"
+   }
+  },
+  {
+   "utterance": "sold my old phone for 6000",
+   "expected": {
+    "amount": 6000,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "My friend returned the 500 I lent him",
+   "expected": {
+    "amount": 500,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "I paid the maid 3000 as her salary",
+   "expected": {
+    "amount": 3000,
+    "type": "expense"
+   }
+  },
+  {
+   "utterance": "I spent 80, no wait, 100 rupees on auto",
+   "expected": {
+    "amount": 100,
+    "category": "transport"
+   }
+  },
+  {
+   "utterance": "paid 500 for petrol. sorry, 600",
+   "expected": {
+    "amount": 600,
+    "category": "transport"
+   }
+  },
+  {
+   "utterance": "Pichle Monday I paid 1,000 for tuition",
+   "expected": {
+    "amount": 1000,
+    "date": "last Monday"
+   }
+  },
+  {
+   "utterance": "I paid my share, 400, for the dinner",
+   "expected": {
+    "amount": 400,
+    "category": "food"
+   }
+  },
+  {
+   "utterance": "note down 250 for medicines",
+   "expected": {
+    "amount": 250,
+    "category": "other"
+   }
+  },
+  {
+   "utterance": "I bought new spectacles yesterday but I forgot how much they cost, just note it",
+   "expected": {
+    "amount": null,
+    "date": "yesterday"
+   }
+  },
+  {
+   "utterance": "I spent a lot on gifts last week, don't ask how much",
+   "expected": {
+    "amount": null,
+    "date": "last week"
+   }
+  },
+  {
+   "utterance": "bought vegetables today, how much I paid I don't remember",
+   "expected": {
+    "amount": null,
+    "category": "groceries"
+   }
+  },
+  {
+   "utterance": "How much did I spend on food last month?",
+   "expected": null
+  },
+  {
+   "utterance": "Can you tell me how much I spent on groceries last week",
+   "expected": null
+  },
+  {
+   "utterance": "could you please show me what I earned this month",
+   "expected": null
+  },
+  {
+   "utterance": "what's my total for transport",
+   "expected": null
+  },
+  {
+   "utterance": "do you know how much I spent on petrol",
+   "expected": null
+  },
+  {
+   "utterance": "show me yesterday's expenses",
+   "expected": null
+  },
+  {
+   "utterance": "Please tell me how many times I ordered from Swiggy",
+   "expected": null
+  },
+  {
+   "utterance": "Please remove yesterday's taxi entry",
+   "expected": null
+  },
+  {
+   "utterance": "change my lunch entry from 145 to 175",
+   "expected": null
+  },
+  {
+   "utterance": "delete the last transaction",
+   "expected": null
+  },
+  {
+   "utterance": "Could you update the grocery entry to 600",
+   "expected": null
+  },
+  {
+   "utterance": "I haven't paid my credit card bill yet",
+   "expected": null
+  },
+  {
+   "utterance": "I did not buy anything today",
+   "expected": null
+  },
+  {
+   "utterance": "no spending today, nothing bought",
+   "expected": null
+  },
+  {
+   "utterance": "remind me to pay the property tax of 7200 next week",
+   "expected": null
+  },
+  {
+   "utterance": "I will pay the rent 15000 tomorrow",
+   "expected": null
+  },
+  {
+   "utterance": "my milk bill is usually around 1950 a month",
+   "expected": null
+  },
+  {
+   "utterance": "my salary is 30000",
+   "expected": null
+  },
+  {
+   "utterance": "my sister bought a refrigerator for 58000",
+   "expected": null
+  },
+  {
+   "utterance": "if I buy that sofa it will cost 32000",
+   "expected": null
+  },
+  {
+   "utterance": "I think I spent too much on food",
+   "expected": null
+  },
+  {
+   "utterance": "prices have gone up, petrol is 105 a litre now",
+   "expected": null
+  },
+  {
+   "utterance": "there is a 20 percent discount on shoes",
+   "expected": null
+  },
+  {
+   "utterance": "the match had 38000 people in the stadium",
+   "expected": null
+  },
+  {
+   "utterance": "I cycled 12 kilometres today",
+   "expected": null
+  },
+  {
+   "utterance": "I walked eight thousand steps today",
+   "expected": null
+  },
+  {
+   "utterance": "I drank three litres of water",
+   "expected": null
+  },
+  {
+   "utterance": "it is 40 degrees outside",
+   "expected": null
+  },
+  {
+   "utterance": "I was thinking of buying a phone for 20000",
+   "expected": null
+  },
+  {
+   "utterance": "my brother spent 5000 on a watch",
+   "expected": null
+  },
+  {
+   "utterance": "tomorrow I am going to spend 500 on movie tickets",
+   "expected": null
+  },
+  {
+   "utterance": "hello",
+   "expected": null
+  },
+  {
+   "utterance": "thank you",
+   "expected": null
+  },
+  {
+   "utterance": "what a day, so costly everything",
+   "expected": null
+  },
+  {
+   "utterance": "Paid 1,800 for the school bus pass this morning",
+   "expected": {
+    "amount": 1800,
+    "category": "transport",
+    "date": "today"
+   }
+  },
+  {
+   "utterance": "i gave fifteen hundred to the plumber yesterday",
+   "expected": {
+    "amount": 1500,
+    "category": "other",
+    "date": "yesterday"
+   }
+  },
+  {
+   "utterance": "Rs. 240 for a dosa lunch at Saravana Bhavan",
+   "expected": {
+    "amount": 240,
+    "category": "food",
+    "merchant": "Saravana Bhavan"
+   }
+  },
+  {
+   "utterance": "ordered a pizza on Zomato, it came to 560",
+   "expected": {
+    "amount": 560,
+    "category": "food",
+    "merchant": "Zomato"
+   }
+  },
+  {
+   "utterance": "Yesterday I spent twenty five hundred on a new kurta",
+   "expected": {
+    "amount": 2500,
+    "category": "shopping",
+    "date": "yesterday"
+   }
+  },
+  {
+   "utterance": "got my interest of 1,250 credited today",
+   "expected": {
+    "amount": 1250,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "The bank credited 3,400 cashback to my account",
+   "expected": {
+    "amount": 3400,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "Paid the auto driver 90 rupees",
+   "expected": {
+    "amount": 90,
+    "category": "transport"
+   }
+  },
+  {
+   "utterance": "topped up my metro card with 500",
+   "expected": {
+    "amount": 500,
+    "category": "transport"
+   }
+  },
+  {
+   "utterance": "I've paid 4,200 for dental treatment last Friday",
+   "expected": {
+    "amount": 4200,
+    "date": "last Friday"
+   }
+  },
+  {
+   "utterance": "last Saturday I bought a gift for 1,100",
+   "expected": {
+    "amount": 1100,
+    "category": "other",
+    "date": "last Saturday"
+   }
+  },
+  {
+   "utterance": "Spent about 300 on snacks",
+   "expected": {
+    "amount": 300,
+    "category": "food"
+   }
+  },
+  {
+   "utterance": "it was 650 for the tickets, I paid on gpay",
+   "expected": {
+    "amount": 650
+   }
+  },
+  {
+   "utterance": "I paid 2,000 for the course on the 5th of June",
+   "expected": {
+    "amount": 2000,
+    "date": "June 5"
+   }
+  },
+  {
+   "utterance": "transferred 10000 to my savings",
+   "expected": {
+    "amount": 10000
+   }
+  },
+  {
+   "utterance": "my client paid 45000 for the project",
+   "expected": {
+    "amount": 45000,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "Paid 300 to the tailor for stitching",
+   "expected": {
+    "amount": 300,
+    "category": "other"
+   }
+  },
+  {
+   "utterance": "oh I paid 120 for parking, no sorry 150",
+   "expected": {
+    "amount": 150
+   }
+  },
+  {
+   "utterance": "I paid 3 thousand for the repair work",
+   "expected": {
+    "amount": 3000,
+    "category": "other"
+   }
+  },
+  {
+   "utterance": "Bought a notebook and pens for 85 rupees",
+   "expected": {
+    "amount": 85
+   }
+  },
+  {
+   "utterance": "a thousand rupees for the electrician",
+   "expected": {
+    "amount": 1000,
+    "category": "other"
+   }
+  },
+  {
+   "utterance": "paid one lakh twenty thousand for the bike",
+   "expected": {
+    "amount": 120000
+   }
+  },
+  {
+   "utterance": "I paid 15k for the laptop bag",
+   "expected": {
+    "amount": 15000
+   }
+  },
+  {
+   "utterance": "my mother gave me 2000 for my birthday",
+   "expected": {
+    "amount": 2000,
+    "type": "income"
+   }
+  },
+  {
+   "utterance": "My share of the bill was 350",
+   "expected": {
+    "amount": 350
+   }
+  },
+  {
+   "utterance": "bus ticket 45 rupees",
+   "expected": {
+    "amount": 45,
+    "category": "transport"
+   }
+  },
+  {
+   "utterance": "What did I spend on Zomato this week?",
+   "expected": null
+  },
+  {
+   "utterance": "how much is left in my budget",
+   "expected": null
+  },
+  {
+   "utterance": "I need to pay the electricity bill of 1800 tomorrow",
+   "expected": null
+  },
+  {
+   "utterance": "Don't forget to add the milk expense",
+   "expected": null
+  },
+  {
+   "utterance": "I might buy a bike for 80000",
+   "expected": null
+  },
+  {
+   "utterance": "my father bought a car for 8 lakhs",
+   "expected": null
+  },
+  {
+   "utterance": "my rent is 12000 every month",
+   "expected": null
+  },
+  {
+   "utterance": "the phone costs 25000",
+   "expected": null
+  },
+  {
+   "utterance": "the ticket price is 450",
+   "expected": null
+  },
+  {
+   "utterance": "I haven't received my salary yet",
+   "expected": null
+  },
+  {
+   "utterance": "I didn't pay the bill today",
+   "expected": null
+  },
+  {
+   "utterance": "I ran 5 kilometres this morning",
+   "expected": null
+  },
+  {
+   "utterance": "I slept for eight hours",
+   "expected": null
+  },
+  {
+   "utterance": "we had 30 guests at the wedding",
+   "expected": null
+  },
+  {
+   "utterance": "it was 35 degrees today",
+   "expected": null
+  },
+  {
+   "utterance": "I scored 90 marks in maths",
+   "expected": null
+  },
+  {
+   "utterance": "the bus number is 342",
+   "expected": null
+  },
+  {
+   "utterance": "my flat number is 1204",
+   "expected": null
+  },
+  {
+   "utterance": "call me at 9876543210",
+   "expected": null
+  },
+  {
+   "utterance": "Could you delete the 450 entry for tea",
+   "expected": null
+  },
+  {
+   "utterance": "please change the amount to 500",
+   "expected": null
+  },
+  {
+   "utterance": "edit yesterday's grocery entry",
+   "expected": null
+  },
+  {
+   "utterance": "can you remove that last entry",
+   "expected": null
+  },
+  {
+   "utterance": "was the electricity bill more than last month?",
+   "expected": null
+  },
+  {
+   "utterance": "is my salary credited",
+   "expected": null
+  },
+  {
+   "utterance": "tell me my spending on petrol",
+   "expected": null
+  },
+  {
+   "utterance": "how much did I pay for the gym in March",
+   "expected": null
+  },
+  {
+   "utterance": "I want to buy a laptop for 60000 someday",
+   "expected": null
+  },
+  {
+   "utterance": "someone told me the tickets are 700",
+   "expected": null
+  },
+  {
+   "utterance": "my colleague paid 500 for lunch",
+   "expected": null
+  },
+  {
+   "utterance": "my friend got a bonus of 20000",
+   "expected": null
+  },
+  {
+   "utterance": "the sale is on, 50 percent off",
+   "expected": null
+  },
+  {
+   "utterance": "I earn around 40000 a month",
+   "expected": null
+  },
+  {
+   "utterance": "emi is due on the 5th",
+   "expected": null
+  },
+  {
+   "utterance": "good morning, how are you",
+   "expected": null
+  },
+  {
+   "utterance": "I am planning to spend 3000 on a trip",
+   "expected": null
+  },
+  {
+   "utterance": "Just so you know, I spend about 500 on petrol weekly",
+   "expected": null
+  }
+ ]
+}

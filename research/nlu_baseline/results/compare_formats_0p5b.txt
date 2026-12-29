@@ -1,0 +1,19 @@
+60 event examples (42 real events), 30 category examples
+[letters] Qwen2.5-0.5B-Instruct event: 3-class 8/60 = 13%; event-vs-not 42/60 = 70% (116 s)
+   confusion (gold -> pred): {('expense', 'income'): 34, ('expense', 'none'): 2, ('income', 'income'): 6, ('none', 'income'): 16, ('none', 'none'): 2}
+   veto at P(none) >= 0.5: 2 vetoed, 1 of them real events
+   veto at P(none) >= 0.7: 0 vetoed, 0 of them real events
+   veto at P(none) >= 0.9: 0 vetoed, 0 of them real events
+   category: 9/30 = 30% (56 s); most confident wrong: [(0.51, 'dev2-069', 'other', 'none'), (0.46, 'test2-039', 'food', 'shopping'), (0.41, 'dev2-067', 'other', 'none'), (0.4, 'dev2-052', 'other', 'none'), (0.39, 'test2-044', 'food', 'shopping')]
+[words] Qwen2.5-0.5B-Instruct event: 3-class 22/60 = 37%; event-vs-not 28/60 = 47% (30656 s)
+   confusion (gold -> pred): {('expense', 'expense'): 1, ('expense', 'income'): 6, ('expense', 'none'): 29, ('income', 'income'): 4, ('income', 'none'): 2, ('none', 'income'): 1, ('none', 'none'): 17}
+   veto at P(none) >= 0.5: 46 vetoed, 30 of them real events
+   veto at P(none) >= 0.7: 41 vetoed, 26 of them real events
+   veto at P(none) >= 0.9: 20 vetoed, 10 of them real events
+   category: 19/30 = 63% (2879 s); most confident wrong: [(0.69, 'test2-001', 'groceries', 'food'), (0.66, 'dev2-107', 'other', 'food'), (0.66, 'dev2-068', 'other', 'none'), (0.63, 'dev2-069', 'other', 'none'), (0.61, 'dev2-108', 'other', 'food')]
+[chat] Qwen2.5-0.5B-Instruct event: 3-class 31/60 = 52%; event-vs-not 49/60 = 82% (545 s)
+   confusion (gold -> pred): {('expense', 'expense'): 16, ('expense', 'income'): 18, ('expense', 'none'): 2, ('income', 'income'): 6, ('none', 'expense'): 4, ('none', 'income'): 5, ('none', 'none'): 9}
+   veto at P(none) >= 0.5: 10 vetoed, 2 of them real events
+   veto at P(none) >= 0.7: 6 vetoed, 1 of them real events
+   veto at P(none) >= 0.9: 2 vetoed, 0 of them real events
+   category: 12/30 = 40% (315 s); most confident wrong: [(0.91, 'dev2-053', 'shopping', 'food'), (0.85, 'dev2-108', 'other', 'food'), (0.83, 'dev2-042', 'groceries', 'food'), (0.82, 'test2-001', 'groceries', 'food'), (0.73, 'dev2-054', 'shopping', 'food')]

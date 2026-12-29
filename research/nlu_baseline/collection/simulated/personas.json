@@ -1,0 +1,1358 @@
+{
+ "_meta": {
+  "SIMULATED": "These contributors are language-model subagents role-playing people. Their text is MODEL-WRITTEN: every report counts it as origin 'model' (source names end in _llm), never as human data.",
+  "created": "2026-10-11",
+  "seed": 20261011,
+  "design": "Persona attributes were sampled with a fixed seed from attribute pools, not hand-picked, with explicit limits: at most 2 personas per job, age and city, at most 3 with limited English, at most 2 with frequent mixing of their own language, at least 6 distinct speaking styles. Each persona answers one half-sheet (5 cards). Models are stratified over haiku, sonnet and opus.",
+  "blind": "Replies for test2 were never read by the developer before the candidates were frozen; only counts were printed.",
+  "number_styles": "Wave 1 (sim01-sim18) was asked to write what the person would say out loud, and almost all of them wrote amounts as spoken words (3 of 86 utterances contained a digit). Wave 2 (sim19-sim36) answers the same half-sheets but writes amounts as digits, as a phone's voice typing would show them. Each card therefore has one words-style and one digits-style reply. The choice was made from aggregate counts only; no blind-set text had been read.",
+  "seed_wave2": 20261012,
+  "test3": "Wave 3 (sim37-sim48) answers a NEW set of scenario cards (collection/test3/) for the replacement blind set test3: sim37-sim42 write amounts as spoken words, sim43-sim48 as digits, each half-sheet once per style. Attributes sampled with a fixed seed (20261014) from the same pools. Created 2026-10-14. Replies were not read by the developer before the candidates were frozen."
+ },
+ "contributors": [
+  {
+   "alias": "sim01_llm",
+   "model": "opus",
+   "set": "test2",
+   "sheet": "A",
+   "half": 1,
+   "card_ids": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "attributes": {
+    "age": 44,
+    "place": "Delhi",
+    "tongue": "Hindi",
+    "job": "small-business accountant",
+    "english": "fluent and fairly formal",
+    "style": "are chatty and add small side comments",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "none"
+   },
+   "reply_file": "test2_replies/sim01_llm.txt",
+   "prompt_file": "prompt_sim01_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim02_llm",
+   "model": "sonnet",
+   "set": "test2",
+   "sheet": "A",
+   "half": 2,
+   "card_ids": [
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10"
+   ],
+   "attributes": {
+    "age": 20,
+    "place": "Ahmedabad",
+    "tongue": "Gujarati",
+    "job": "college lecturer",
+    "english": "fluent and fairly formal",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "frequent"
+   },
+   "reply_file": "test2_replies/sim02_llm.txt",
+   "prompt_file": "prompt_sim02_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim03_llm",
+   "model": "haiku",
+   "set": "test2",
+   "sheet": "B",
+   "half": 1,
+   "card_ids": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "attributes": {
+    "age": 33,
+    "place": "Kolkata",
+    "tongue": "Bengali",
+    "job": "homemaker",
+    "english": "limited: very short phrases, often mixing in your own language",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test2_replies/sim03_llm.txt",
+   "prompt_file": "prompt_sim03_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim04_llm",
+   "model": "sonnet",
+   "set": "test2",
+   "sheet": "B",
+   "half": 2,
+   "card_ids": [
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10"
+   ],
+   "attributes": {
+    "age": 28,
+    "place": "Patna",
+    "tongue": "Hindi",
+    "job": "college lecturer",
+    "english": "fluent and casual",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "none"
+   },
+   "reply_file": "test2_replies/sim04_llm.txt",
+   "prompt_file": "prompt_sim04_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim05_llm",
+   "model": "opus",
+   "set": "test2",
+   "sheet": "C",
+   "half": 1,
+   "card_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "attributes": {
+    "age": 44,
+    "place": "Hyderabad",
+    "tongue": "Telugu",
+    "job": "shop assistant",
+    "english": "fluent and casual",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "none"
+   },
+   "reply_file": "test2_replies/sim05_llm.txt",
+   "prompt_file": "prompt_sim05_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim06_llm",
+   "model": "haiku",
+   "set": "test2",
+   "sheet": "C",
+   "half": 2,
+   "card_ids": [
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10"
+   ],
+   "attributes": {
+    "age": 24,
+    "place": "Hyderabad",
+    "tongue": "Telugu",
+    "job": "college student",
+    "english": "fluent, and you speak the way you text",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "few"
+   },
+   "reply_file": "test2_replies/sim06_llm.txt",
+   "prompt_file": "prompt_sim06_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim07_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "D",
+   "half": 1,
+   "card_ids": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+   ],
+   "attributes": {
+    "age": 33,
+    "place": "Delhi",
+    "tongue": "Hindi",
+    "job": "vegetable seller at a city market",
+    "english": "fluent, and you speak the way you text",
+    "style": "are careful and precise, and state every detail",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim07_llm.txt",
+   "prompt_file": "prompt_sim07_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim08_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "D",
+   "half": 2,
+   "card_ids": [
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10"
+   ],
+   "attributes": {
+    "age": 72,
+    "place": "Coimbatore",
+    "tongue": "Tamil",
+    "job": "taxi driver",
+    "english": "fluent and fairly formal",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim08_llm.txt",
+   "prompt_file": "prompt_sim08_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim09_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "E",
+   "half": 1,
+   "card_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+   ],
+   "attributes": {
+    "age": 38,
+    "place": "Guwahati",
+    "tongue": "Assamese",
+    "job": "software engineer",
+    "english": "fluent, and you speak the way you text",
+    "style": "dictate the way voice typing writes it: all lowercase, no punctuation",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "frequent"
+   },
+   "reply_file": "dev2/replies/sim09_llm.txt",
+   "prompt_file": "prompt_sim09_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim10_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "E",
+   "half": 2,
+   "card_ids": [
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10"
+   ],
+   "attributes": {
+    "age": 24,
+    "place": "Jaipur",
+    "tongue": "Hindi",
+    "job": "vegetable seller at a city market",
+    "english": "fluent and casual",
+    "style": "are chatty and add small side comments",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim10_llm.txt",
+   "prompt_file": "prompt_sim10_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim11_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "F",
+   "half": 1,
+   "card_ids": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "attributes": {
+    "age": 38,
+    "place": "Patna",
+    "tongue": "Hindi",
+    "job": "pharmacist",
+    "english": "fluent, and you speak the way you text",
+    "style": "are careful and precise, and state every detail",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "few"
+   },
+   "reply_file": "dev2/replies/sim11_llm.txt",
+   "prompt_file": "prompt_sim11_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim12_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "F",
+   "half": 2,
+   "card_ids": [
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10"
+   ],
+   "attributes": {
+    "age": 51,
+    "place": "Chandigarh",
+    "tongue": "Punjabi",
+    "job": "shop assistant",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "are chatty and add small side comments",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim12_llm.txt",
+   "prompt_file": "prompt_sim12_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim13_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "G",
+   "half": 1,
+   "card_ids": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "attributes": {
+    "age": 17,
+    "place": "Chennai",
+    "tongue": "Tamil",
+    "job": "food-delivery rider",
+    "english": "fluent and fairly formal",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "few"
+   },
+   "reply_file": "dev2/replies/sim13_llm.txt",
+   "prompt_file": "prompt_sim13_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim14_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "G",
+   "half": 2,
+   "card_ids": [
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "G10"
+   ],
+   "attributes": {
+    "age": 72,
+    "place": "Bengaluru",
+    "tongue": "Kannada",
+    "job": "tailor",
+    "english": "fluent and fairly formal",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "few"
+   },
+   "reply_file": "dev2/replies/sim14_llm.txt",
+   "prompt_file": "prompt_sim14_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim15_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "H",
+   "half": 1,
+   "card_ids": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5"
+   ],
+   "attributes": {
+    "age": 66,
+    "place": "Pune",
+    "tongue": "Marathi",
+    "job": "tailor",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim15_llm.txt",
+   "prompt_file": "prompt_sim15_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim16_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "H",
+   "half": 2,
+   "card_ids": [
+    "H6",
+    "H7",
+    "H8",
+    "H9",
+    "H10"
+   ],
+   "attributes": {
+    "age": 28,
+    "place": "Guwahati",
+    "tongue": "Assamese",
+    "job": "staff nurse",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim16_llm.txt",
+   "prompt_file": "prompt_sim16_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim17_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "I",
+   "half": 1,
+   "card_ids": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "attributes": {
+    "age": 20,
+    "place": "Kochi",
+    "tongue": "Malayalam",
+    "job": "food-delivery rider",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim17_llm.txt",
+   "prompt_file": "prompt_sim17_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "alias": "sim18_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "I",
+   "half": 2,
+   "card_ids": [
+    "I6",
+    "I7",
+    "I8",
+    "I9",
+    "I10"
+   ],
+   "attributes": {
+    "age": 17,
+    "place": "Coimbatore",
+    "tongue": "Tamil",
+    "job": "pharmacist",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "are blunt and keep everything very short",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim18_llm.txt",
+   "prompt_file": "prompt_sim18_llm.txt",
+   "wave": 1,
+   "number_style": "words"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim19_llm",
+   "model": "opus",
+   "set": "test2",
+   "sheet": "A",
+   "half": 1,
+   "card_ids": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "attributes": {
+    "age": 58,
+    "place": "Guwahati",
+    "tongue": "Assamese",
+    "job": "homemaker",
+    "english": "limited: very short phrases, often mixing in your own language",
+    "style": "are blunt and keep everything very short",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "few"
+   },
+   "reply_file": "test2_replies/sim19_llm.txt",
+   "prompt_file": "prompt_sim19_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim20_llm",
+   "model": "haiku",
+   "set": "test2",
+   "sheet": "A",
+   "half": 2,
+   "card_ids": [
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10"
+   ],
+   "attributes": {
+    "age": 72,
+    "place": "Pune",
+    "tongue": "Marathi",
+    "job": "vegetable seller at a city market",
+    "english": "fluent and fairly formal",
+    "style": "are blunt and keep everything very short",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test2_replies/sim20_llm.txt",
+   "prompt_file": "prompt_sim20_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim21_llm",
+   "model": "sonnet",
+   "set": "test2",
+   "sheet": "B",
+   "half": 1,
+   "card_ids": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "attributes": {
+    "age": 66,
+    "place": "Lucknow",
+    "tongue": "Hindi",
+    "job": "vegetable seller at a city market",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "frequent"
+   },
+   "reply_file": "test2_replies/sim21_llm.txt",
+   "prompt_file": "prompt_sim21_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim22_llm",
+   "model": "sonnet",
+   "set": "test2",
+   "sheet": "B",
+   "half": 2,
+   "card_ids": [
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10"
+   ],
+   "attributes": {
+    "age": 33,
+    "place": "Delhi",
+    "tongue": "Hindi",
+    "job": "taxi driver",
+    "english": "fluent and fairly formal",
+    "style": "are careful and precise, and state every detail",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test2_replies/sim22_llm.txt",
+   "prompt_file": "prompt_sim22_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim23_llm",
+   "model": "haiku",
+   "set": "test2",
+   "sheet": "C",
+   "half": 1,
+   "card_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "attributes": {
+    "age": 72,
+    "place": "Delhi",
+    "tongue": "Hindi",
+    "job": "freelance graphic designer",
+    "english": "fluent, and you speak the way you text",
+    "style": "are careful and precise, and state every detail",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test2_replies/sim23_llm.txt",
+   "prompt_file": "prompt_sim23_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim24_llm",
+   "model": "opus",
+   "set": "test2",
+   "sheet": "C",
+   "half": 2,
+   "card_ids": [
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10"
+   ],
+   "attributes": {
+    "age": 28,
+    "place": "Patna",
+    "tongue": "Hindi",
+    "job": "shop assistant",
+    "english": "limited: very short phrases, often mixing in your own language",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test2_replies/sim24_llm.txt",
+   "prompt_file": "prompt_sim24_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim25_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "D",
+   "half": 1,
+   "card_ids": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+   ],
+   "attributes": {
+    "age": 66,
+    "place": "Chandigarh",
+    "tongue": "Punjabi",
+    "job": "food-delivery rider",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "are blunt and keep everything very short",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "few"
+   },
+   "reply_file": "dev2/replies/sim25_llm.txt",
+   "prompt_file": "prompt_sim25_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim26_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "D",
+   "half": 2,
+   "card_ids": [
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10"
+   ],
+   "attributes": {
+    "age": 24,
+    "place": "Jaipur",
+    "tongue": "Hindi",
+    "job": "software engineer",
+    "english": "fluent, and you speak the way you text",
+    "style": "are blunt and keep everything very short",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim26_llm.txt",
+   "prompt_file": "prompt_sim26_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim27_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "E",
+   "half": 1,
+   "card_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+   ],
+   "attributes": {
+    "age": 20,
+    "place": "Chennai",
+    "tongue": "Tamil",
+    "job": "software engineer",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "are chatty and add small side comments",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim27_llm.txt",
+   "prompt_file": "prompt_sim27_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim28_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "E",
+   "half": 2,
+   "card_ids": [
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10"
+   ],
+   "attributes": {
+    "age": 28,
+    "place": "Chandigarh",
+    "tongue": "Punjabi",
+    "job": "staff nurse",
+    "english": "fluent and casual",
+    "style": "dictate the way voice typing writes it: all lowercase, no punctuation",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim28_llm.txt",
+   "prompt_file": "prompt_sim28_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim29_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "F",
+   "half": 1,
+   "card_ids": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "attributes": {
+    "age": 33,
+    "place": "Kolkata",
+    "tongue": "Bengali",
+    "job": "staff nurse",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "dictate the way voice typing writes it: all lowercase, no punctuation",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "few"
+   },
+   "reply_file": "dev2/replies/sim29_llm.txt",
+   "prompt_file": "prompt_sim29_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim30_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "F",
+   "half": 2,
+   "card_ids": [
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10"
+   ],
+   "attributes": {
+    "age": 51,
+    "place": "Lucknow",
+    "tongue": "Hindi",
+    "job": "auto-rickshaw driver",
+    "english": "fluent and casual",
+    "style": "dictate the way voice typing writes it: all lowercase, no punctuation",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim30_llm.txt",
+   "prompt_file": "prompt_sim30_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim31_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "G",
+   "half": 1,
+   "card_ids": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "attributes": {
+    "age": 44,
+    "place": "Pune",
+    "tongue": "Marathi",
+    "job": "tailor",
+    "english": "functional: short simple sentences with some grammar slips",
+    "style": "are a bit distracted: you trail off and sometimes correct yourself",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "dev2/replies/sim31_llm.txt",
+   "prompt_file": "prompt_sim31_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim32_llm",
+   "model": "sonnet",
+   "set": "dev2",
+   "sheet": "G",
+   "half": 2,
+   "card_ids": [
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "G10"
+   ],
+   "attributes": {
+    "age": 17,
+    "place": "Kolkata",
+    "tongue": "Bengali",
+    "job": "kirana shop owner",
+    "english": "fluent and fairly formal",
+    "style": "are careful and precise, and state every detail",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "few"
+   },
+   "reply_file": "dev2/replies/sim32_llm.txt",
+   "prompt_file": "prompt_sim32_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim33_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "H",
+   "half": 1,
+   "card_ids": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5"
+   ],
+   "attributes": {
+    "age": 51,
+    "place": "Nagpur",
+    "tongue": "Marathi",
+    "job": "college lecturer",
+    "english": "fluent, and you speak the way you text",
+    "style": "are a bit distracted: you trail off and sometimes correct yourself",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim33_llm.txt",
+   "prompt_file": "prompt_sim33_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim34_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "H",
+   "half": 2,
+   "card_ids": [
+    "H6",
+    "H7",
+    "H8",
+    "H9",
+    "H10"
+   ],
+   "attributes": {
+    "age": 24,
+    "place": "Kochi",
+    "tongue": "Malayalam",
+    "job": "college student",
+    "english": "fluent and fairly formal",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "frequent"
+   },
+   "reply_file": "dev2/replies/sim34_llm.txt",
+   "prompt_file": "prompt_sim34_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim35_llm",
+   "model": "haiku",
+   "set": "dev2",
+   "sheet": "I",
+   "half": 1,
+   "card_ids": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5"
+   ],
+   "attributes": {
+    "age": 44,
+    "place": "Kochi",
+    "tongue": "Malayalam",
+    "job": "office clerk",
+    "english": "fluent, and you speak the way you text",
+    "style": "are a bit distracted: you trail off and sometimes correct yourself",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim35_llm.txt",
+   "prompt_file": "prompt_sim35_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim36_llm",
+   "model": "opus",
+   "set": "dev2",
+   "sheet": "I",
+   "half": 2,
+   "card_ids": [
+    "I6",
+    "I7",
+    "I8",
+    "I9",
+    "I10"
+   ],
+   "attributes": {
+    "age": 38,
+    "place": "Bhubaneswar",
+    "tongue": "Odia",
+    "job": "small-business accountant",
+    "english": "fluent and casual",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "dev2/replies/sim36_llm.txt",
+   "prompt_file": "prompt_sim36_llm.txt"
+  },
+  {
+   "wave": 1,
+   "number_style": "words",
+   "alias": "sim37_llm",
+   "model": "haiku",
+   "set": "test3",
+   "sheet": "K",
+   "half": 1,
+   "card_ids": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5"
+   ],
+   "attributes": {
+    "age": 28,
+    "place": "Nagpur",
+    "tongue": "Marathi",
+    "job": "tailor",
+    "english": "fluent and fairly formal",
+    "style": "are careful and precise, and state every detail",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "none"
+   },
+   "reply_file": "test3_replies/sim37_llm.txt",
+   "prompt_file": "prompt_sim37_llm.txt"
+  },
+  {
+   "wave": 1,
+   "number_style": "words",
+   "alias": "sim38_llm",
+   "model": "sonnet",
+   "set": "test3",
+   "sheet": "L",
+   "half": 1,
+   "card_ids": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "attributes": {
+    "age": 33,
+    "place": "Coimbatore",
+    "tongue": "Tamil",
+    "job": "small-business accountant",
+    "english": "fluent, and you speak the way you text",
+    "style": "are blunt and keep everything very short",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "test3_replies/sim38_llm.txt",
+   "prompt_file": "prompt_sim38_llm.txt"
+  },
+  {
+   "wave": 1,
+   "number_style": "words",
+   "alias": "sim39_llm",
+   "model": "sonnet",
+   "set": "test3",
+   "sheet": "L",
+   "half": 2,
+   "card_ids": [
+    "L6",
+    "L7",
+    "L8",
+    "L9",
+    "L10"
+   ],
+   "attributes": {
+    "age": 58,
+    "place": "Bhubaneswar",
+    "tongue": "Odia",
+    "job": "staff nurse",
+    "english": "fluent, and you speak the way you text",
+    "style": "are a bit distracted: you trail off and sometimes correct yourself",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "none"
+   },
+   "reply_file": "test3_replies/sim39_llm.txt",
+   "prompt_file": "prompt_sim39_llm.txt"
+  },
+  {
+   "wave": 1,
+   "number_style": "words",
+   "alias": "sim40_llm",
+   "model": "opus",
+   "set": "test3",
+   "sheet": "K",
+   "half": 2,
+   "card_ids": [
+    "K6",
+    "K7",
+    "K8",
+    "K9",
+    "K10"
+   ],
+   "attributes": {
+    "age": 58,
+    "place": "Ahmedabad",
+    "tongue": "Gujarati",
+    "job": "tailor",
+    "english": "fluent, and you speak the way you text",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "none"
+   },
+   "reply_file": "test3_replies/sim40_llm.txt",
+   "prompt_file": "prompt_sim40_llm.txt"
+  },
+  {
+   "wave": 1,
+   "number_style": "words",
+   "alias": "sim41_llm",
+   "model": "opus",
+   "set": "test3",
+   "sheet": "J",
+   "half": 1,
+   "card_ids": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5"
+   ],
+   "attributes": {
+    "age": 33,
+    "place": "Bhubaneswar",
+    "tongue": "Odia",
+    "job": "college lecturer",
+    "english": "fluent, and you speak the way you text",
+    "style": "are blunt and keep everything very short",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "none"
+   },
+   "reply_file": "test3_replies/sim41_llm.txt",
+   "prompt_file": "prompt_sim41_llm.txt"
+  },
+  {
+   "wave": 1,
+   "number_style": "words",
+   "alias": "sim42_llm",
+   "model": "haiku",
+   "set": "test3",
+   "sheet": "J",
+   "half": 2,
+   "card_ids": [
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "J10"
+   ],
+   "attributes": {
+    "age": 38,
+    "place": "Lucknow",
+    "tongue": "Hindi",
+    "job": "software engineer",
+    "english": "fluent and casual",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test3_replies/sim42_llm.txt",
+   "prompt_file": "prompt_sim42_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim43_llm",
+   "model": "haiku",
+   "set": "test3",
+   "sheet": "K",
+   "half": 2,
+   "card_ids": [
+    "K6",
+    "K7",
+    "K8",
+    "K9",
+    "K10"
+   ],
+   "attributes": {
+    "age": 24,
+    "place": "Chennai",
+    "tongue": "Tamil",
+    "job": "kirana shop owner",
+    "english": "limited: very short phrases, often mixing in your own language",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "talk to the assistant like a person ('hey, ...')",
+    "mixing": "frequent"
+   },
+   "reply_file": "test3_replies/sim43_llm.txt",
+   "prompt_file": "prompt_sim43_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim44_llm",
+   "model": "haiku",
+   "set": "test3",
+   "sheet": "J",
+   "half": 2,
+   "card_ids": [
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "J10"
+   ],
+   "attributes": {
+    "age": 20,
+    "place": "Guwahati",
+    "tongue": "Assamese",
+    "job": "shop assistant",
+    "english": "fluent, and you speak the way you text",
+    "style": "speak fast, with fillers like 'um', 'like' and 'basically'",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test3_replies/sim44_llm.txt",
+   "prompt_file": "prompt_sim44_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim45_llm",
+   "model": "opus",
+   "set": "test3",
+   "sheet": "K",
+   "half": 1,
+   "card_ids": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5"
+   ],
+   "attributes": {
+    "age": 38,
+    "place": "Chennai",
+    "tongue": "Tamil",
+    "job": "shop assistant",
+    "english": "fluent and casual",
+    "style": "are a bit distracted: you trail off and sometimes correct yourself",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "none"
+   },
+   "reply_file": "test3_replies/sim45_llm.txt",
+   "prompt_file": "prompt_sim45_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim46_llm",
+   "model": "sonnet",
+   "set": "test3",
+   "sheet": "L",
+   "half": 1,
+   "card_ids": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "attributes": {
+    "age": 24,
+    "place": "Patna",
+    "tongue": "Hindi",
+    "job": "college student",
+    "english": "fluent and fairly formal",
+    "style": "speak slowly and politely, and like to add 'only' or 'rupees' after amounts",
+    "habit": "give the assistant instructions ('note this down', 'add ...')",
+    "mixing": "none"
+   },
+   "reply_file": "test3_replies/sim46_llm.txt",
+   "prompt_file": "prompt_sim46_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim47_llm",
+   "model": "sonnet",
+   "set": "test3",
+   "sheet": "L",
+   "half": 2,
+   "card_ids": [
+    "L6",
+    "L7",
+    "L8",
+    "L9",
+    "L10"
+   ],
+   "attributes": {
+    "age": 72,
+    "place": "Patna",
+    "tongue": "Hindi",
+    "job": "small-business accountant",
+    "english": "fluent, and you speak the way you text",
+    "style": "dictate the way voice typing writes it: all lowercase, no punctuation",
+    "habit": "just state the facts without addressing the assistant",
+    "mixing": "few"
+   },
+   "reply_file": "test3_replies/sim47_llm.txt",
+   "prompt_file": "prompt_sim47_llm.txt"
+  },
+  {
+   "wave": 2,
+   "number_style": "digits",
+   "alias": "sim48_llm",
+   "model": "opus",
+   "set": "test3",
+   "sheet": "J",
+   "half": 1,
+   "card_ids": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5"
+   ],
+   "attributes": {
+    "age": 17,
+    "place": "Nagpur",
+    "tongue": "Marathi",
+    "job": "homemaker",
+    "english": "limited: very short phrases, often mixing in your own language",
+    "style": "are chatty and add small side comments",
+    "habit": "have hardly used a voice assistant before and are slightly unsure how to talk to it",
+    "mixing": "few"
+   },
+   "reply_file": "test3_replies/sim48_llm.txt",
+   "prompt_file": "prompt_sim48_llm.txt"
+  }
+ ]
+}

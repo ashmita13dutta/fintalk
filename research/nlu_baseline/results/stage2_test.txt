@@ -1,0 +1,41 @@
+WARNING: rules_v12:extract already ran on dataset_test.json with identical code (1 earlier run(s)); the result cannot differ.
+Data: dataset_test.json | 94 examples | extractors run once each: rules_v12:extract, c3_llm:extract
+
+== Summary (headline examples; flagged are outside the rule) ==
+  extractor                            n  unsafe  fully correct   FP   FN
+  rules_v12:extract                   75       0             71    0    2
+  c3_llm:extract                      75       0             71    0    2
+
+== Fully correct by origin (n: human=21, model=54) ==
+  rules_v12:extract                 human: 21/21 (unsafe 0)  model: 50/54 (unsafe 0)
+  c3_llm:extract                    human: 21/21 (unsafe 0)  model: 50/54 (unsafe 0)
+
+== Fully correct by amount_form (n: ?=75) ==
+  rules_v12:extract                 ?: 71/75 (unsafe 0)
+  c3_llm:extract                    ?: 71/75 (unsafe 0)
+
+====================================================================================================
+Baseline:  rules_v12:extract
+Candidate: c3_llm:extract
+Data:      dataset_test.json
+Examples:  75 headline + 19 flagged (flagged are outside the rule)
+
+== Each extractor (headline examples) ==
+  baseline : unsafe 0/75 (0.0%)   fully correct 71/75 (94.7%)
+  candidate: unsafe 0/75 (0.0%)   fully correct 71/75 (94.7%)
+
+== Paired outcomes (fully correct) ==
+  both correct 71 | fixed by candidate 0 | broken by candidate 0 | neither 4
+  McNemar exact p = 1.0000 (0 discordant pairs; fewer than 6 discordant pairs, so p < 0.05 is unreachable on this set)
+  unsafe only in candidate: 0 | unsafe only in baseline: 0
+
+== Pre-registered rule on this set ==
+  1. unsafe(candidate) <= unsafe(baseline): PASS (0 vs 0)
+  2. fixed > broken:                        FAIL (0 vs 0)
+  => rule NOT MET on this set (inconclusive: too few differences to separate the arms)
+
+== By origin (n, fixed, broken) ==
+  human                         21     0     0
+  model                         54     0     0
+
+== Flagged examples: 19 (unsafe: baseline 7, candidate 7) ==

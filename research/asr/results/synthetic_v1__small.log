@@ -1,0 +1,8 @@
+
+== small (int8, beam 5): load 5.3 s, peak memory 891 MB, free RAM at start 2.55 GB ==
+  auto   en_hi_voice  n= 63  WER 0.138  CER 0.071  RTF 8.59  median 15.70 s  p95 19.77 s  language 62/63  amount kept 27 lost 14 CHANGED 2 invented 0 (no amount either side 20)  same result 44/63
+  auto   en_us_voice  n= 63  WER 0.004  CER 0.001  RTF 4.65  median 15.45 s  p95 19.84 s  language 63/63  amount kept 42 lost 1 CHANGED 0 invented 0 (no amount either side 20)  same result 62/63
+  auto   hi_hi_voice  n= 20  WER 0.559  CER 0.251  RTF 4.62  median 16.16 s  p95 18.34 s  language 19/20  gold amount as digits 2/16  output script {'devanagari': 19, 'latin': 1}
+  forced en_hi_voice  n= 63  WER 0.125  CER 0.053  RTF 1.61  median 7.54 s  p95 8.42 s  amount kept 27 lost 14 CHANGED 2 invented 0 (no amount either side 20)  same result 44/63
+  forced en_us_voice  n= 63  WER 0.004  CER 0.001  RTF 2.02  median 7.60 s  p95 9.03 s  amount kept 42 lost 1 CHANGED 0 invented 0 (no amount either side 20)  same result 62/63
+  forced hi_hi_voice  n= 20  WER 0.546  CER 0.228  RTF 2.82  median 9.68 s  p95 12.51 s  gold amount as digits 2/16  output script {'devanagari': 20}

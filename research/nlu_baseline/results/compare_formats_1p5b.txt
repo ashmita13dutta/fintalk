@@ -1,0 +1,7 @@
+60 event examples (42 real events), 30 category examples
+[letters] Qwen2.5-1.5B-Instruct event: 3-class 38/60 = 63%; event-vs-not 48/60 = 80% (615 s)
+   confusion (gold -> pred): {('expense', 'expense'): 17, ('expense', 'income'): 10, ('expense', 'none'): 9, ('income', 'income'): 6, ('none', 'income'): 3, ('none', 'none'): 15}
+   veto at P(none) >= 0.5: 19 vetoed, 4 of them real events
+   veto at P(none) >= 0.7: 8 vetoed, 0 of them real events
+   veto at P(none) >= 0.9: 0 vetoed, 0 of them real events
+   category: 24/30 = 80% (0 s); most confident wrong: [(0.84, 'dev2-028', 'transport', 'none'), (0.79, 'dev2-027', 'transport', 'none'), (0.76, 'dev2-026', 'groceries', 'food'), (0.7, 'dev2-009', 'other', 'none'), (0.61, 'dev2-067', 'other', 'none')]

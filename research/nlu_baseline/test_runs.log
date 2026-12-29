@@ -1,0 +1,21 @@
+2026-10-07T20:14:15	rule_based_extractor:extract	dataset_test.json
+2026-10-13T18:24:54	rule_based_extractor:extract	dataset_test2.json	69f1c2d4ea77	60c52dd6c5a2
+2026-10-13T18:24:54	rules_v11:extract	dataset_test2.json	69f1c2d4ea77	58e4fc6a3314
+2026-10-13T18:24:54	c2_hybrid:extract	dataset_test2.json	69f1c2d4ea77	c9db446308f2
+2026-10-13T18:27:25	rule_based_extractor:extract	dataset_test.json	c9cafc0b7e7d	60c52dd6c5a2
+2026-10-13T18:27:25	rules_v11:extract	dataset_test.json	c9cafc0b7e7d	58e4fc6a3314
+2026-10-13T18:27:25	c2_hybrid:extract	dataset_test.json	c9cafc0b7e7d	c9db446308f2
+2026-10-13T18:27:50	rule_based_extractor:extract	dataset_test2.json	69f1c2d4ea77	60c52dd6c5a2
+2026-10-13T18:27:50	rules_v11:extract	dataset_test2.json	69f1c2d4ea77	58e4fc6a3314
+2026-10-22T23:28:51	rule_based_extractor:extract	dataset_test3.json	0f7189433f1b	60c52dd6c5a2
+2026-10-22T23:28:51	rules_v11:extract	dataset_test3.json	0f7189433f1b	58e4fc6a3314
+2026-10-22T23:28:51	rules_v12:extract	dataset_test3.json	0f7189433f1b	0e0ef1f165d4
+2026-10-22T23:28:51	c2_hybrid:extract	dataset_test3.json	0f7189433f1b	c9db446308f2
+2026-10-22T23:29:59	rule_based_extractor:extract	dataset_test.json	c9cafc0b7e7d	60c52dd6c5a2
+2026-10-22T23:29:59	rules_v11:extract	dataset_test.json	c9cafc0b7e7d	58e4fc6a3314
+2026-10-22T23:29:59	rules_v12:extract	dataset_test.json	c9cafc0b7e7d	0e0ef1f165d4
+2026-10-22T23:29:59	c2_hybrid:extract	dataset_test.json	c9cafc0b7e7d	c9db446308f2
+2026-11-13T20:19:32	rules_v12:extract	dataset_test3.json	0f7189433f1b	0e0ef1f165d4
+2026-11-13T20:19:32	c3_llm:extract	dataset_test3.json	0f7189433f1b	023c2dc1c92d
+2026-11-13T21:21:59	rules_v12:extract	dataset_test.json	c9cafc0b7e7d	0e0ef1f165d4
+2026-11-13T21:21:59	c3_llm:extract	dataset_test.json	c9cafc0b7e7d	023c2dc1c92d

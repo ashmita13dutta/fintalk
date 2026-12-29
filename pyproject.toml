@@ -1,0 +1,14 @@
+[project]
+name = "fintalk"
+version = "0.1.0"
+description = "FinTalk core: a deterministic personal-finance engine driven by natural-language text"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+speech = ["faster-whisper==1.2.1", "av<17"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q -p no:cacheprovider"

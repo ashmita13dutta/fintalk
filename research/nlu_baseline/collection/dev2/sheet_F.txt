@@ -1,0 +1,49 @@
+Hi, and thank you for helping! This takes about 5 minutes.
+
+I'm testing a voice assistant that helps people keep track of their money. You just talk to it: you tell it what you spent or received, or you ask it questions. To test it properly I need to see how REAL people say these things, in their own words.
+
+Below are 10 small situations. They are made up, so just use the details given. For each one, write exactly what you would SAY to the assistant, in one go, the way you would really talk.
+
+A few rules:
+- Write it the way you would say it out loud. There is no right or wrong answer and no special format to learn.
+- One line per situation. Please don't polish it afterwards.
+- Please write it yourself. Don't use ChatGPT, Gemini or any other AI, and don't compare answers with anyone, even if yours feel odd. The natural version is exactly what I need.
+- Write in whatever way comes naturally. English is fine, and if you would normally mix in Hindi or other words, that's fine too.
+- If a situation makes no sense to you, write SKIP for it.
+- Please don't add any real personal or bank details.
+
+Your first name or a nickname (only used to name your answers file): ____________
+
+SITUATIONS
+
+F1. This morning you bought a five-kilo bag of rice at the supermarket for ₹320. Tell the app.
+
+F2. Yesterday you got ₹75 cashback on a PhonePe payment. Tell the app.
+
+F3. Last Saturday you bought a birthday cake for a friend. It cost ₹650. Tell the app.
+
+F4. Today you topped up your travel card with ₹200. Tell the app.
+
+F5. At a cafe today you had a coffee and a sandwich, around ₹280 in all. Tell the app.
+
+F6. This morning you paid ₹5,000 for your gym membership for the quarter. Tell the app.
+
+F7. Today you bought a phone cover and a screen guard together for ₹450. Tell the app.
+
+F8. You want to see all your spending on transport this month. Ask the app.
+
+F9. You're thinking of buying a ₹4,000 pair of headphones, but you haven't decided. Tell the app what you're considering.
+
+F10. You tell the app that you haven't paid the water bill yet.
+
+
+HOW TO SEND YOUR ANSWERS
+Reply with one line per situation, starting with its number, like this:
+F1: what you would say
+F2: what you would say
+(and so on for all 10)
+
+Then add a last line:
+I wrote these myself without AI help: yes / no
+
+Thank you!

@@ -1,0 +1,5 @@
+G6: Hey, on 3rd March I paid ₹12,500 online for my car insurance premium, please note it down.
+G7: Hey, today my groceries bill was ₹1,130, but the shopkeeper gave ₹130 discount, so finally I paid ₹1,000 only. Please add that.
+G8: Hey, I walked 4 kilometres today instead of taking an auto, so I saved the auto bhara.
+G9: Hey, there is one bhul in yesterday's tea entry, it is showing ₹59 but I paid ₹95. Please correct it to ₹95.
+G10: Hey, please delete that dinner entry from last Friday, the one of ₹680.

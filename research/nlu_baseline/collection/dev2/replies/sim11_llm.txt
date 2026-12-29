@@ -1,0 +1,5 @@
+F1: hey, so I have bought this morning a five kilo ka bag of rice from the supermarket, it was exactly three hundred twenty rupees, please add it as expense
+F2: hey, kal, I mean yesterday, I got seventy five rupees cashback on a PhonePe payment, so add that as money received, seventy five rupees
+F3: hey, last Saturday I bought one birthday cake for my friend, uh, it cost six hundred fifty rupees, please log it under expenses
+F4: hey, aaj I recharged my travel card with two hundred rupees, just add it in expenses, two hundred
+F5: hey umm, today at the cafe I had one coffee and one sandwich, around two eighty rupees total, so add that please

@@ -1,0 +1,4 @@
+
+== base (int8, beam 5): load 0.9 s, peak memory 604 MB, free RAM at start 2.35 GB ==
+  auto   fleurs_hi_in_dev n=100  WER 1.053  CER 0.893  RTF 1.19  median 5.71 s  p95 38.46 s  language 90/100  gold amount as digits 0/0  output script {'latin': 52, 'arabic': 41, 'devanagari': 4, 'other': 3}
+  forced fleurs_hi_in_dev n=100  WER 1.065  CER 0.910  RTF 35.87  median 5.27 s  p95 122.46 s  gold amount as digits 0/0  output script {'latin': 58, 'arabic': 35, 'devanagari': 6, 'none': 1}

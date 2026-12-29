@@ -1,0 +1,49 @@
+Hi, and thank you for helping! This takes about 5 minutes.
+
+I'm testing a voice assistant that helps people keep track of their money. You just talk to it: you tell it what you spent or received, or you ask it questions. To test it properly I need to see how REAL people say these things, in their own words.
+
+Below are 10 small situations. They are made up, so just use the details given. For each one, write exactly what you would SAY to the assistant, in one go, the way you would really talk.
+
+A few rules:
+- Write it the way you would say it out loud. There is no right or wrong answer and no special format to learn.
+- One line per situation. Please don't polish it afterwards.
+- Please write it yourself. Don't use ChatGPT, Gemini or any other AI, and don't compare answers with anyone, even if yours feel odd. The natural version is exactly what I need.
+- Write in whatever way comes naturally. English is fine, and if you would normally mix in Hindi or other words, that's fine too.
+- If a situation makes no sense to you, write SKIP for it.
+- Please don't add any real personal or bank details.
+
+Your first name or a nickname (only used to name your answers file): ____________
+
+SITUATIONS
+
+G1. Lunch today was ₹210. While telling the app, you first say 260 by mistake and then correct yourself.
+
+G2. You and two friends took a cab that cost ₹1,260 in total. Your own share was ₹420. Tell the app what you paid.
+
+G3. Yesterday you bought school shoes for your child. You paid quite a bit, but you don't want to give a number. Tell the app.
+
+G4. This morning you paid ₹2,100 for a year's newspaper subscription. Tell the app.
+
+G5. Last Tuesday you donated ₹501 at the temple. Tell the app.
+
+G6. On 3 March you paid your car insurance premium of ₹12,500 online. Tell the app.
+
+G7. Your groceries came to ₹1,130, but the shopkeeper gave you ₹130 off, so you paid ₹1,000 today. Tell the app.
+
+G8. You tell the app that you walked four kilometres to save the auto fare.
+
+G9. You paid ₹95 for tea yesterday, but the app has it as ₹59. Ask the app to correct it.
+
+G10. You want the app to delete the ₹680 dinner entry from last Friday.
+
+
+HOW TO SEND YOUR ANSWERS
+Reply with one line per situation, starting with its number, like this:
+G1: what you would say
+G2: what you would say
+(and so on for all 10)
+
+Then add a last line:
+I wrote these myself without AI help: yes / no
+
+Thank you!

@@ -1,0 +1,49 @@
+Hi, and thank you for helping! This takes about 5 minutes.
+
+I'm testing a voice assistant that helps people keep track of their money. You just talk to it: you tell it what you spent or received, or you ask it questions. To test it properly I need to see how REAL people say these things, in their own words.
+
+Below are 10 small situations. They are made up, so just use the details given. For each one, write exactly what you would SAY to the assistant, in one go, the way you would really talk.
+
+A few rules:
+- Write it the way you would say it out loud. There is no right or wrong answer and no special format to learn.
+- One line per situation. Please don't polish it afterwards.
+- Please write it yourself. Don't use ChatGPT, Gemini or any other AI, and don't compare answers with anyone, even if yours feel odd. The natural version is exactly what I need.
+- Write in whatever way comes naturally. English is fine, and if you would normally mix in Hindi or other words, that's fine too.
+- If a situation makes no sense to you, write SKIP for it.
+- Please don't add any real personal or bank details.
+
+Your first name or a nickname (only used to name your answers file): ____________
+
+SITUATIONS
+
+E1. This morning a friend paid you back the ₹2,500 you had lent him. Tell the app.
+
+E2. A client transferred ₹7,500 to your account last Thursday for the logo you designed. Tell the app.
+
+E3. At the corner shop today you bought a kilo of tomatoes and a bunch of coriander for 55 rupees. Tell the app.
+
+E4. You paid ₹165 toll on the highway today. Tell the app.
+
+E5. Yesterday you took a one-month subscription to a streaming service for ₹499. Tell the app.
+
+E6. Last week you bought a kurta for a family wedding. It cost about three thousand rupees. Tell the app.
+
+E7. Yesterday you visited the dentist and paid ₹800 for the check-up. Tell the app.
+
+E8. You tell the app that your brother spent ₹3,200 on a jacket.
+
+E9. You ask the app whether ₹150 is too much to pay for a haircut.
+
+E10. You tell the app that the traffic was terrible today and you were late for work.
+
+
+HOW TO SEND YOUR ANSWERS
+Reply with one line per situation, starting with its number, like this:
+E1: what you would say
+E2: what you would say
+(and so on for all 10)
+
+Then add a last line:
+I wrote these myself without AI help: yes / no
+
+Thank you!
