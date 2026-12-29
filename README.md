@@ -137,6 +137,11 @@ docs/          architecture, decisions, experiment log
 
 Read more: [architecture](docs/architecture.md) · [decisions](docs/decisions.md) · [experiments](docs/experiments.md)
 
+
+## 📄 Licence
+
+[MIT](LICENSE) for the code. Third-party data keeps its own licence (see below).
+
 ---
 
 <sub>FLEURS sentences listed in <code>research/asr/</code> are from the FLEURS dataset (Google), CC-BY-4.0. The NPTEL-based
